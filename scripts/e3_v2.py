@@ -22,7 +22,7 @@ STOP = set("a an the of to in on at by for with and or but as is are was were be
            "those it its his her their he she they them him from into than then there which who whom whose "
            "has have had not no".split())
 HEDGES = ["apparently", "seems", "seemed", "appears to", "may have", "might", "possibly", "probably", "alleg",
-          "rumor", "speculat", "claim", "suggest", "no indication", "no evidence", "unlikely", "believed",
+          "rumor", "speculat", "claim", "possib", "no indication", "no evidence", "unlikely", "believed",
           "could have", "charge was made", "purported", "reportedly"]
 SAY_VERBS = ["testified", "stated", "said", "told", "reported", "informed", "advised", "indicated",
              "related", "described", "recalled", "asserted", "declared", "concluded"]

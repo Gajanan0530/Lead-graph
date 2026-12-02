@@ -54,6 +54,14 @@ def slug(text):
     return re.sub(r"[^a-z0-9]+", "_", text.lower()).strip("_")
 
 
+NEGATION = re.compile(r"\b(no|not|never|none|neither|nor|without|cannot)\b|n't", re.I)
+
+
+def is_negated(claim):
+    """A claim like 'contain no mention' must not be read as a link between its entities."""
+    return bool(NEGATION.search(claim["predicate"] + " " + " ".join(claim["object"].split()[:3])))
+
+
 def resolve_entities(mentions, aliases):
     """Turn raw mentions into canonical entities. Returns (entities, alias_index)."""
     entities = {}  # key -> dict
@@ -88,12 +96,24 @@ def resolve_entities(mentions, aliases):
 
     full_person_keys = {key for (m, key, disp, forced) in cleaned
                         if m["label"] == "person" and len(key.split()) >= 2}
+    def name_compatible(a, b):
+        ta, tb = a.split(), b.split()
+        return (ta[0] == tb[0] and ta[-1] == tb[-1] and
+                all(any(x == y or (len(x) == 1 and y.startswith(x)) for y in tb[1:-1]) for x in ta[1:-1]))
+
+    merge = {}
+    for a in full_person_keys:
+        fuller = [b for b in full_person_keys if b != a and len(b) > len(a) and name_compatible(a, b)]
+        if len(fuller) == 1:
+            merge[a] = fuller[0]  # e.g. "lee h oswald" -> "lee harvey oswald"
     surname_map = defaultdict(set)
-    for key in full_person_keys:
+    for key in {merge.get(k, k) for k in full_person_keys}:
         surname_map[key.split()[-1]].add(key)
 
     # Pass 2: build entities.
     for m, key, display, forced in cleaned:
+        if not forced and m["label"] == "person" and key in merge:
+            key, display = merge[key], None
         if (not forced and m["label"] == "person" and len(key.split()) == 1):
             candidates = surname_map.get(key, set())
             if len(candidates) == 1:
@@ -108,6 +128,11 @@ def resolve_entities(mentions, aliases):
         ent["types"][m["label"]] += 1
         ent["aliases"].add(m["text"].strip())
         ent["chunks"].add(m["chunk_id"])
+    # show each entity under its fullest spelling that exactly matches its key
+    for key, ent in entities.items():
+        exact = [a for a in ent["aliases"] if norm_name(a) == key]
+        if exact:
+            ent["name"] = max(exact, key=len)
     # canonical names from the alias file should show their proper form
     for alias_text, canonical in aliases.items():
         key = norm_name(canonical)
@@ -145,15 +170,18 @@ def find_entity_keys(text_norm, alias_index):
 
 
 def link_claim(claim, alias_index):
-    subject_key = None
+    """Returns (subject_keys, object_keys). A subject may name several entities ('Pizzo and Wilson')."""
     n = norm_name(claim["subject"])
     tokens = strip_titles(n)
+    subject_keys = []
     for candidate in (n, " ".join(tokens)):
         if candidate in alias_index:
-            subject_key = alias_index[candidate]
+            subject_keys = [alias_index[candidate]]
             break
-    found = [k for k in find_entity_keys(norm_name(claim["object"]), alias_index) if k != subject_key]
-    return subject_key, sorted(found)
+    if not subject_keys:
+        subject_keys = find_entity_keys(n, alias_index)
+    found = [k for k in find_entity_keys(norm_name(claim["object"]), alias_index) if k not in subject_keys]
+    return subject_keys, sorted(found)
 
 
 def main():
@@ -225,17 +253,18 @@ def main():
             claim_rows.append({"id": cid, "predicate": c["predicate"], "subject_text": c["subject"],
                                "object_text": c["object"], "quote": c["evidence"].strip("\"' "),
                                "stance": c["stance"], "status": status, "attributed_to": attribution,
-                               "model": MODEL_LABEL, "extractor": EXTRACTOR})
+                               "model": MODEL_LABEL, "extractor": EXTRACTOR,
+                               "negated": is_negated(c)})
             ev_rows.append({"claim": cid, "chunk": c["chunk_id"]})
-            subject_key, object_keys = link_claim(c, alias_index)
-            if subject_key:
+            subject_keys, object_keys = link_claim(c, alias_index)
+            if subject_keys:
                 linked_subject += 1
-                subj_rows.append({"claim": cid, "entity": slug(subject_key)})
+                subj_rows += [{"claim": cid, "entity": slug(k)} for k in subject_keys]
             ment_rows += [{"claim": cid, "entity": slug(k)} for k in object_keys]
         conn.execute("UNWIND $rows AS r MERGE (c:Claim {id: r.id}) SET c.predicate = r.predicate, "
                      "c.subject_text = r.subject_text, c.object_text = r.object_text, c.quote = r.quote, "
                      "c.stance = r.stance, c.status = r.status, c.attributed_to = r.attributed_to, "
-                     "c.model = r.model, c.extractor = r.extractor", {"rows": claim_rows})
+                     "c.model = r.model, c.extractor = r.extractor, c.negated = r.negated", {"rows": claim_rows})
         conn.execute("UNWIND $rows AS r MATCH (c:Claim {id: r.claim}), (k:Chunk {id: r.chunk}) MERGE (c)-[:EVIDENCED_BY]->(k)", {"rows": ev_rows})
         conn.execute("UNWIND $rows AS r MATCH (c:Claim {id: r.claim}), (e:Entity {id: r.entity}) MERGE (c)-[:SUBJECT]->(e)", {"rows": subj_rows})
         conn.execute("UNWIND $rows AS r MATCH (c:Claim {id: r.claim}), (e:Entity {id: r.entity}) MERGE (c)-[:MENTIONS]->(e)", {"rows": ment_rows})
@@ -252,6 +281,7 @@ def main():
         skipped = len([1 for i, c in enumerate(claims) if c["checks"]["grounded"] and marks.get(str(i)) == 0])
         print(f"  Left out: {len(claims) - len(kept) - skipped} claims failing checks, {skipped} marked unfaithful")
 
+        print(f"  Negated claims (kept out of default leads): {sum(r['negated'] for r in claim_rows)}")
         types = Counter(r["type"] for r in ent_rows)
         print(f"  Entity types: {dict(types)}")
         review = [r for r in ent_rows if r["needs_review"]]

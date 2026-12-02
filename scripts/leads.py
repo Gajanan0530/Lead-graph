@@ -33,12 +33,24 @@ def find_entity(conn, text):
     return found[0]["id"], found[0]["name"]
 
 
+OPTS = {"strict": False, "include_negated": False}
+
+
+def claim_filter():
+    parts = []
+    if not OPTS["include_negated"]:
+        parts.append("coalesce(c.negated, false) = false")
+    if OPTS["strict"]:
+        parts.append("c.stance <> 'hedged'")
+    return (" AND " + " AND ".join(parts)) if parts else ""
+
+
 def claim_details(conn, claim_id):
     r = rows(conn,
              "MATCH (c:Claim {id: $id})-[:EVIDENCED_BY]->(k:Chunk)-[:PART_OF]->(d:Document) "
              "RETURN c.subject_text AS s, c.predicate AS p, c.object_text AS o, c.quote AS quote, "
-             "c.stance AS stance, c.status AS status, c.attributed_to AS who, k.id AS chunk, "
-             "d.title AS doc, d.url AS url", {"id": claim_id})
+             "c.stance AS stance, c.status AS status, c.attributed_to AS who, c.negated AS negated, "
+             "k.id AS chunk, d.title AS doc, d.url AS url", {"id": claim_id})
     return r[0]
 
 
@@ -46,6 +58,10 @@ def show_claim(conn, claim_id, indent="   "):
     c = claim_details(conn, claim_id)
     print(f"{indent}claim: {c['s']} | {c['p']} | {c['o']}")
     flags = f"stance: {c['stance']}; status: {c['status']}" + (f"; says: {c['who']}" if c["who"] else "")
+    if c["negated"]:
+        flags += "; NEGATED (says something did NOT happen)"
+    if c["stance"] == "hedged":
+        flags += "; HEDGED (reported, not established)"
     print(f"{indent}       ({flags})")
     print(textwrap.fill(f"quote: \"{c['quote']}\"", 96, initial_indent=indent + "       ",
                         subsequent_indent=indent + "       "))
@@ -56,10 +72,11 @@ def show_claim(conn, claim_id, indent="   "):
 def explore(conn, entity_id, name):
     result = rows(conn,
                   "MATCH (a:Entity {id: $a})<-[:SUBJECT|MENTIONS]-(c:Claim)-[:SUBJECT|MENTIONS]->(x:Entity) "
-                  "WHERE x.id <> $a RETURN x.name AS name, x.type AS type, collect(DISTINCT c.id) AS claims "
+                  "WHERE x.id <> $a" + claim_filter() + " "
+                  "RETURN x.name AS name, x.type AS type, collect(DISTINCT c.id) AS claims "
                   "ORDER BY size(collect(DISTINCT c.id)) DESC", {"a": entity_id})
     if not result:
-        print(f"No claim-backed connections found for {name}.")
+        print(f"No claim-backed connections found for {name} (with the current filters).")
         return
     print(f"\nEntities connected to {name} through at least one claim ({len(result)}):")
     for r in result:
@@ -74,20 +91,26 @@ def claim_degree(conn, entity_id):
 
 def connect(conn, a_id, a_name, b_id, b_name, max_hops, avoid_ids):
     paths = rows(conn,
-                 f"MATCH p = SHORTEST 25 (a:Entity {{id: $a}})-[:SUBJECT|MENTIONS*..{max_hops}]-(b:Entity {{id: $b}}) "
-                 "RETURN [n IN nodes(p) | n.id] AS ids, [n IN nodes(p) | labels(n)[0]] AS kinds",
+                 f"MATCH p = SHORTEST 60 (a:Entity {{id: $a}})-[:SUBJECT|MENTIONS*..{max_hops}]-(b:Entity {{id: $b}}) "
+                 "RETURN [n IN nodes(p) | n.id] AS ids, [n IN nodes(p) | labels(n)[0]] AS kinds, "
+                 "[n IN nodes(p) | CASE WHEN n:Claim THEN coalesce(n.negated, false) ELSE false END] AS negs, "
+                 "[n IN nodes(p) | CASE WHEN n:Claim THEN n.stance ELSE '' END] AS stances",
                  {"a": a_id, "b": b_id})
     if not paths:
         return False
-    chosen = None
+    chosen, filtered_out = None, 0
     for p in paths:
         inner = {i for i, k in zip(p["ids"], p["kinds"]) if k == "Entity" and i not in (a_id, b_id)}
-        if not (inner & avoid_ids):
-            chosen = p
-            break
+        bad = any(k == "Claim" and ((neg and not OPTS["include_negated"]) or (OPTS["strict"] and st == "hedged"))
+                  for k, neg, st in zip(p["kinds"], p["negs"], p["stances"]))
+        if inner & avoid_ids or bad:
+            filtered_out += 1
+            continue
+        chosen = p
+        break
     if chosen is None:
-        print("\nThe only connections found pass through an entity you asked to avoid. "
-              "Run again without --avoid to see them.")
+        print("\nConnections exist, but every one passes through an avoided entity, a negated claim, "
+              "or (with --strict) a hedged claim. Relax --avoid, --strict or add --include-negated.")
         return True
     ids, kinds = chosen["ids"], chosen["kinds"]
     claims = [i for i, k in zip(ids, kinds) if k == "Claim"]
@@ -123,7 +146,10 @@ def main():
     parser.add_argument("second", nargs="?")
     parser.add_argument("--max-hops", type=int, default=8)
     parser.add_argument("--avoid", action="append", default=[], help="route around this entity (repeatable)")
+    parser.add_argument("--strict", action="store_true", help="ignore hedged claims")
+    parser.add_argument("--include-negated", action="store_true", help="also use claims saying something did NOT happen")
     args = parser.parse_args()
+    OPTS["strict"], OPTS["include_negated"] = args.strict, args.include_negated
 
     with relate.connect(str(STORE), read_only=True) as conn:
         a_id, a_name = find_entity(conn, args.first)
