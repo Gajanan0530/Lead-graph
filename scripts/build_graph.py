@@ -29,7 +29,10 @@ STORE = ROOT / "store" / "lead_graph.rl"
 MODEL_LABEL = "qwen2.5:7b"
 EXTRACTOR = "e3b-v2"
 TITLES = {"mrs", "mr", "ms", "miss", "dr", "superintendent", "deputy", "sheriff", "general", "rabbi",
-          "captain", "chief", "officer", "detective", "agent", "special"}
+          "captain", "chief", "officer", "detective", "agent", "special", "patrolman", "premier", "district",
+          "attorney", "maj", "gen", "major", "lt", "lieutenant", "col", "colonel", "sgt", "sergeant", "capt",
+          "senator", "judge", "governor", "mayor", "commander", "inspector", "reverend", "father", "president",
+          "vice", "sen", "rep"}
 GENERIC_SINGLE = {"soviet", "american", "russian", "cuban", "mexican", "official", "officials", "agents",
                   "communist", "communists", "president", "secretary", "clerk", "witness", "witnesses",
                   "government", "embassy", "party", "committee", "department"}
@@ -44,10 +47,11 @@ def norm_name(text):
 
 
 def strip_titles(norm):
+    """Drop leading titles and any stray footnote numbers inside a name."""
     tokens = norm.split()
     while tokens and tokens[0] in TITLES:
         tokens = tokens[1:]
-    return tokens
+    return [t for t in tokens if not t.isdigit()]
 
 
 def slug(text):
@@ -62,6 +66,18 @@ def is_negated(claim):
     return bool(NEGATION.search(claim["predicate"] + " " + " ".join(claim["object"].split()[:3])))
 
 
+def initial_ok(x, y):
+    """Two name parts match if equal, or one is the initial of the other ('m' and 'marrion')."""
+    return x == y or (len(x) == 1 and y.startswith(x)) or (len(y) == 1 and x.startswith(y))
+
+
+def name_compatible(a, b):
+    ta, tb = a.split(), b.split()
+    if ta[-1] != tb[-1] or not initial_ok(ta[0], tb[0]):
+        return False
+    return all(any(initial_ok(x, y) for y in tb[1:-1]) for x in ta[1:-1])
+
+
 def resolve_entities(mentions, aliases):
     """Turn raw mentions into canonical entities. Returns (entities, alias_index)."""
     entities = {}  # key -> dict
@@ -72,62 +88,79 @@ def resolve_entities(mentions, aliases):
                              "needs_review": False, "note": ""}
         return entities[key]
 
-    # Pass 1: clean mentions and find multi-word person names (used to resolve surnames).
-    cleaned = []
+    # Pass 1: clean mentions.
+    cleaned = []  # (mention, key, display, forced)
     for m in mentions:
         raw = norm_name(m["text"])
         if raw in aliases:
             canonical = aliases[raw]
             cleaned.append((m, norm_name(canonical), canonical, True))
             continue
+        if m["label"] == "person" and (" and " in f" {raw} " or "&" in m["text"]):
+            continue  # two people in one mention, e.g. "Ruth and Michael Paine"
         tokens = strip_titles(raw)
         if not tokens or len(" ".join(tokens)) < 3:
             continue
-        display = " ".join(m["text"].split())
-        display_tokens = display.split()
+        display_tokens = [t for t in " ".join(m["text"].split()).split() if not t.strip(".,;:").isdigit()]
         while display_tokens and norm_name(display_tokens[0]) in TITLES:
             display_tokens = display_tokens[1:]
-        display = " ".join(display_tokens) or display
+        display = " ".join(display_tokens)
         if not display[:1].isupper():
             continue  # names are capitalised; this drops phrases like "major powers"
         if len(tokens) == 1 and tokens[0] in GENERIC_SINGLE:
             continue
         cleaned.append((m, " ".join(tokens), display, False))
 
+    forced_keys = {key for (m, key, disp, forced) in cleaned if forced}
     full_person_keys = {key for (m, key, disp, forced) in cleaned
                         if m["label"] == "person" and len(key.split()) >= 2}
-    def name_compatible(a, b):
-        ta, tb = a.split(), b.split()
-        return (ta[0] == tb[0] and ta[-1] == tb[-1] and
-                all(any(x == y or (len(x) == 1 and y.startswith(x)) for y in tb[1:-1]) for x in ta[1:-1]))
 
+    # Merge spelling variants of one person ("lee h oswald" -> "lee harvey oswald").
     merge = {}
     for a in full_person_keys:
+        if a in forced_keys:
+            continue  # a curated name never gets merged away
         fuller = [b for b in full_person_keys if b != a and len(b) > len(a) and name_compatible(a, b)]
         if len(fuller) == 1:
-            merge[a] = fuller[0]  # e.g. "lee h oswald" -> "lee harvey oswald"
-    surname_map = defaultdict(set)
-    for key in {merge.get(k, k) for k in full_person_keys}:
+            merge[a] = fuller[0]
+
+    def canon(key):
+        seen = set()
+        while key in merge and key not in seen:
+            seen.add(key)
+            key = merge[key]
+        return key
+
+    surname_map, key_chunks = defaultdict(set), defaultdict(set)
+    for key in {canon(k) for k in full_person_keys}:
         surname_map[key.split()[-1]].add(key)
+    for m, key, display, forced in cleaned:
+        if m["label"] == "person" and len(key.split()) >= 2:
+            key_chunks[canon(key)].add(m["chunk_id"])
 
     # Pass 2: build entities.
     for m, key, display, forced in cleaned:
-        if not forced and m["label"] == "person" and key in merge:
-            key, display = merge[key], None
-        if (not forced and m["label"] == "person" and len(key.split()) == 1):
-            candidates = surname_map.get(key, set())
-            if len(candidates) == 1:
-                key = next(iter(candidates))
-                display = None
-            elif len(candidates) > 1:
-                ent = get(key, display)
-                ent["needs_review"], ent["note"] = True, "ambiguous surname: " + ", ".join(sorted(candidates))
+        if not forced and m["label"] == "person":
+            if len(key.split()) >= 2:
+                if canon(key) != key:
+                    key, display = canon(key), None
+            else:
+                candidates = surname_map.get(key, set())
+                local = {k for k in candidates if m["chunk_id"] in key_chunks[k]}
+                if len(local) == 1:
+                    key, display = next(iter(local)), None
+                elif len(candidates) == 1:
+                    key, display = next(iter(candidates)), None
+                elif len(candidates) > 1:
+                    ent = get(key, display)
+                    ent["needs_review"], ent["note"] = True, "ambiguous surname: " + ", ".join(sorted(candidates))
         ent = get(key, display or key.title())
         if display and ent["name"] == key.title() and not forced:
             ent["name"] = display
         ent["types"][m["label"]] += 1
         ent["aliases"].add(m["text"].strip())
         ent["chunks"].add(m["chunk_id"])
+
     # show each entity under its fullest spelling that exactly matches its key
     for key, ent in entities.items():
         exact = [a for a in ent["aliases"] if norm_name(a) == key]
