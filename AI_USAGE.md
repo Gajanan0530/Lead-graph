@@ -1,6 +1,6 @@
 \# AI usage disclosure
 
-\- Claude (Anthropic): project planning, architecture, and code writing assistance.
+\- Claude (Anthropic): project planning and assistance.
 
 \- Local open-source models (to be listed with licenses as they are adopted).
 
