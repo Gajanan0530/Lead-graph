@@ -1,4 +1,4 @@
-\# Lead Graph
+## Lead Graph
 
 
 
@@ -10,7 +10,7 @@ importantly, where those reports agree, disagree, or leave gaps.
 
 
 
-\*\*This is a research tool, not a verdict.\*\* Every connection you see traces back to an exact
+*\*This is a research tool, not a verdict.\*\* Every connection you see traces back to an exact
 
 quoted passage from a named, public document. The graph never states or implies who was
 
@@ -20,7 +20,7 @@ every claim back to its source.
 
 
 
-\## Use case
+## Use case
 
 
 
@@ -52,21 +52,21 @@ the Secret Service are connected — with the exact quote and source link attach
 
 
 
-\## How it uses Relate
+## How it uses Relate
 
 
 
-\- \*\*Mode: single file.\*\* The graph lives in `store/lead\_graph.rl`, one portable file committed
+- \*\*Mode: single file.\*\* The graph lives in `store/lead\_graph.rl`, one portable file committed
 
 &#x20; to this repo.
 
-\- \*\*Why this mode:\*\* the dataset is modest (a few hundred documents' worth of passages) and the
+- \*\*Why this mode:\*\* the dataset is modest (a few hundred documents' worth of passages) and the
 
 &#x20; project needs to be inspectable and clonable by judges with zero setup — a single file is the
 
 &#x20; simplest thing that satisfies that.
 
-\- \*\*What the graph models:\*\* `Document` → `Chunk` (a passage) → `Claim` (a subject/predicate/object
+- \*\*What the graph models:\*\* `Document` → `Chunk` (a passage) → `Claim` (a subject/predicate/object
 
 &#x20; extracted from that passage, carrying its exact quote, a stance label, and a status) →
 
@@ -74,7 +74,7 @@ the Secret Service are connected — with the exact quote and source link attach
 
 &#x20; `MENTIONS`; entities link to the chunks they appear in via `MENTIONED\_IN`.
 
-\- \*\*Relate features used:\*\* persistent single-file storage, Cypher pattern matching, shortest-path
+- \*\*Relate features used:\*\* persistent single-file storage, Cypher pattern matching, shortest-path
 
 &#x20; queries (`ANY SHORTEST`, `SHORTEST k`) for multi-hop lead-finding, full-text indexes on claim
 
@@ -82,17 +82,17 @@ the Secret Service are connected — with the exact quote and source link attach
 
 
 
-\## Data sources
+## Data sources
 
 
 
-\- Warren Commission Report (1964): Chapter 1 (Summary and Conclusions), Chapter 6
+- Warren Commission Report (1964): Chapter 1 (Summary and Conclusions), Chapter 6
 
 &#x20; (Investigation of Possible Conspiracy), Appendix 5 (List of Witnesses), from the U.S.
 
 &#x20; National Archives' web edition.
 
-\- House Select Committee on Assassinations Report (1979): Summary of Findings, Introduction,
+- House Select Committee on Assassinations Report (1979): Summary of Findings, Introduction,
 
 &#x20; Part I.D (agency and department performance), Part III (Recommendations), also from the
 
@@ -108,7 +108,7 @@ corpus institutional rather than graphic.
 
 
 
-\## Pipeline
+## Pipeline
 
 
 
@@ -152,7 +152,7 @@ corpus institutional rather than graphic.
 
 
 
-\## Setup and run
+## Setup and run
 
 
 
@@ -220,15 +220,15 @@ relate serve --mcp stdio --database store\\lead\_graph.rl --read-only
 
 
 
-\## Honest evaluation
+## Honest evaluation
 
 
 
-\- \*\*Entity extraction (GLiNER):\*\* hand-marked against 10 sampled passages (98 entity instances):
+- \*\*Entity extraction (GLiNER):\*\* hand-marked against 10 sampled passages (98 entity instances):
 
 &#x20; precision 0.89, recall 0.93, F1 0.91.
 
-\- \*\*Claim extraction (Qwen2.5-7B + automatic grounding checks):\*\* of 1,671 extracted claims,
+- \*\*Claim extraction (Qwen2.5-7B + automatic grounding checks):\*\* of 1,671 extracted claims,
 
 &#x20; 1,179 (71%) pass the automatic grounding checks. A random sample of 40 of those claims was
 
@@ -240,43 +240,43 @@ relate serve --mcp stdio --database store\\lead\_graph.rl --read-only
 
 &#x20; HSCA-specific claims alone.
 
-\- \*\*Reviewing was done by one person\*\* (the project author, with guidance), not an independent
+- \*\*Reviewing was done by one person\*\* (the project author, with guidance), not an independent
 
 &#x20; panel. This is a real limitation, stated plainly rather than hidden.
 
-\- \*\*Final graph size:\*\* 7 documents, 556 passages, 700 entities, 1,671 claims (1,179 passing
+- \*\*Final graph size:\*\* 7 documents, 556 passages, 700 entities, 1,671 claims (1,179 passing
 
 &#x20; automatic grounding checks).
 
 
 
-\## Limitations
+## Limitations
 
 
 
-\- This is a provenance and contradiction-mapping tool, not a conclusion-generating one. It does
+- This is a provenance and contradiction-mapping tool, not a conclusion-generating one. It does
 
 &#x20; not and cannot determine what actually happened in 1963; it only shows what official documents
 
 &#x20; state, and where they differ.
 
-\- Claim extraction is probabilistic. Every claim's "machine\_extracted" status and its exact
+- Claim extraction is probabilistic. Every claim's "machine\_extracted" status and its exact
 
 &#x20; quote are shown precisely so a reader can verify it themselves rather than take it on faith.
 
-\- Name resolution is rule-based and was checked by hand against the real output; a short list of
+- Name resolution is rule-based and was checked by hand against the real output; a short list of
 
 &#x20; genuinely ambiguous names (several different people sharing one surname, such as Johnson,
 
 &#x20; Tippit, or Paine) is flagged in the graph rather than silently guessed.
 
-\- The corpus is a curated subset of two reports, not their entirety, chosen to stay within the
+- The corpus is a curated subset of two reports, not their entirety, chosen to stay within the
 
 &#x20; hackathon's time constraints and to avoid graphic/forensic content.
 
 
 
-\## AI tool use
+## AI tool use
 
 
 
@@ -288,7 +288,7 @@ are used in the extraction pipeline itself.
 
 
 
-\## License
+## License
 
 
 
