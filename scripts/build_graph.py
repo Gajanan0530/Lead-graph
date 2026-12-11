@@ -189,7 +189,8 @@ def find_entity_keys(text_norm, alias_index):
     text = " " + text_norm + " "
     found = []
     for alias in sorted(alias_index, key=len, reverse=True):
-        if len(alias) < 4:
+        if len(alias) < 4 or (" " not in alias and alias in {"committee", "commission", "department",
+                "office", "service", "agency", "bureau", "board", "council", "office", "secretary"}):
             continue
         pattern = f" {alias} "
         start = text.find(pattern)

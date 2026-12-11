@@ -25,5 +25,41 @@
     "characters": 43511,
     "words": 7738,
     "sha256": "9e79be7f8a940393e3687d6500a3508ac32e1b1adaaf157c416162f25c5572cf"
+  },
+  {
+    "id": "hsca_summary",
+    "title": "HSCA Report, Summary of Findings and Recommendations",
+    "url": "https://www.archives.gov/research/jfk/select-committee-report/summary.html",
+    "fetched_at_utc": "2026-12-10T09:58:11+00:00",
+    "characters": 31736,
+    "words": 4707,
+    "sha256": "4871cec7face0f52412823ecdb7f95a4316515ee9afeb8b273af4d3378436938"
+  },
+  {
+    "id": "hsca_intro",
+    "title": "HSCA Report, Introduction",
+    "url": "https://www.archives.gov/research/jfk/select-committee-report/intro.html",
+    "fetched_at_utc": "2026-12-10T09:58:15+00:00",
+    "characters": 2479,
+    "words": 397,
+    "sha256": "c9ce7bd5462645c3272de4d22d8efc8870077e70452fce1dceab1b40f0307bb9"
+  },
+  {
+    "id": "hsca_1d",
+    "title": "HSCA Report, I.D: Agency and department performance",
+    "url": "https://www.archives.gov/research/jfk/select-committee-report/part-1d.html",
+    "fetched_at_utc": "2026-12-10T09:58:20+00:00",
+    "characters": 10470,
+    "words": 1644,
+    "sha256": "c441f24c0ee5860e7e40327657b49f5e055aebffcaab2d8e135cf75b76a4d2e1"
+  },
+  {
+    "id": "hsca_rec",
+    "title": "HSCA Report, III: Recommendations",
+    "url": "https://www.archives.gov/research/jfk/select-committee-report/part-3-recommendations.html",
+    "fetched_at_utc": "2026-12-10T09:58:23+00:00",
+    "characters": 21305,
+    "words": 3197,
+    "sha256": "20aa2f2dcbe770d5acc94e1bf51895c56203868f0c8ff40e8d3313d51c325abf"
   }
 ]

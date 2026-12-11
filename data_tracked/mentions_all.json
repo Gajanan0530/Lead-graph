@@ -26764,5 +26764,2801 @@
     "text": "Socialist Workers Party",
     "label": "organization",
     "score": 0.977
+  },
+  {
+    "chunk_id": "hsca_summary-0025",
+    "text": "intelligence and investigative agencies",
+    "label": "organization",
+    "score": 0.59
+  },
+  {
+    "chunk_id": "hsca_summary-0025",
+    "text": "United States",
+    "label": "location",
+    "score": 0.847
+  },
+  {
+    "chunk_id": "hsca_summary-0025",
+    "text": "informants",
+    "label": "person",
+    "score": 0.84
+  },
+  {
+    "chunk_id": "hsca_summary-0025",
+    "text": "informants",
+    "label": "person",
+    "score": 0.827
+  },
+  {
+    "chunk_id": "hsca_summary-0025",
+    "text": "investigative agencies",
+    "label": "organization",
+    "score": 0.545
+  },
+  {
+    "chunk_id": "hsca_summary-0025",
+    "text": "informant",
+    "label": "person",
+    "score": 0.868
+  },
+  {
+    "chunk_id": "hsca_summary-0025",
+    "text": "informant",
+    "label": "person",
+    "score": 0.628
+  },
+  {
+    "chunk_id": "hsca_1d-0000",
+    "text": "The Secret Service",
+    "label": "organization",
+    "score": 0.597
+  },
+  {
+    "chunk_id": "hsca_1d-0000",
+    "text": "The Department of Justice",
+    "label": "organization",
+    "score": 0.584
+  },
+  {
+    "chunk_id": "hsca_1d-0000",
+    "text": "Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.857
+  },
+  {
+    "chunk_id": "hsca_1d-0000",
+    "text": "Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.756
+  },
+  {
+    "chunk_id": "hsca_1d-0000",
+    "text": "The Central Intelligence Agency",
+    "label": "organization",
+    "score": 0.761
+  },
+  {
+    "chunk_id": "hsca_1d-0000",
+    "text": "The Secret Service",
+    "label": "organization",
+    "score": 0.613
+  },
+  {
+    "chunk_id": "hsca_1d-0000",
+    "text": "President",
+    "label": "person",
+    "score": 0.883
+  },
+  {
+    "chunk_id": "hsca_1d-0000",
+    "text": "Dallas",
+    "label": "location",
+    "score": 0.849
+  },
+  {
+    "chunk_id": "hsca_summary-0024",
+    "text": "Federal investigative agencies",
+    "label": "organization",
+    "score": 0.555
+  },
+  {
+    "chunk_id": "hsca_summary-0024",
+    "text": "victims",
+    "label": "person",
+    "score": 0.741
+  },
+  {
+    "chunk_id": "hsca_summary-0024",
+    "text": "Central Intelligence Agency",
+    "label": "organization",
+    "score": 0.906
+  },
+  {
+    "chunk_id": "hsca_summary-0024",
+    "text": "Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.94
+  },
+  {
+    "chunk_id": "hsca_rec-0005",
+    "text": "ancient Greece",
+    "label": "location",
+    "score": 0.705
+  },
+  {
+    "chunk_id": "hsca_rec-0005",
+    "text": "medieval Christian",
+    "label": "organization",
+    "score": 0.505
+  },
+  {
+    "chunk_id": "hsca_rec-0005",
+    "text": "Mariana",
+    "label": "person",
+    "score": 0.844
+  },
+  {
+    "chunk_id": "hsca_rec-0005",
+    "text": "Buchanan",
+    "label": "person",
+    "score": 0.771
+  },
+  {
+    "chunk_id": "hsca_rec-0005",
+    "text": "Nazi Germany",
+    "label": "location",
+    "score": 0.774
+  },
+  {
+    "chunk_id": "hsca_summary-0011",
+    "text": "The Warren Commission",
+    "label": "organization",
+    "score": 0.84
+  },
+  {
+    "chunk_id": "hsca_summary-0011",
+    "text": "President",
+    "label": "person",
+    "score": 0.808
+  },
+  {
+    "chunk_id": "hsca_summary-0011",
+    "text": "The Warren Commission",
+    "label": "organization",
+    "score": 0.797
+  },
+  {
+    "chunk_id": "hsca_summary-0011",
+    "text": "The Warren Commission",
+    "label": "organization",
+    "score": 0.787
+  },
+  {
+    "chunk_id": "hsca_rec-0006",
+    "text": "The Eisenhower Commission",
+    "label": "organization",
+    "score": 0.624
+  },
+  {
+    "chunk_id": "hsca_rec-0006",
+    "text": "United States",
+    "label": "location",
+    "score": 0.843
+  },
+  {
+    "chunk_id": "hsca_rec-0006",
+    "text": "President",
+    "label": "person",
+    "score": 0.906
+  },
+  {
+    "chunk_id": "hsca_rec-0006",
+    "text": "Government",
+    "label": "organization",
+    "score": 0.55
+  },
+  {
+    "chunk_id": "hsca_rec-0006",
+    "text": "public facilities",
+    "label": "location",
+    "score": 0.586
+  },
+  {
+    "chunk_id": "hsca_rec-0006",
+    "text": "law enforcement agencies",
+    "label": "organization",
+    "score": 0.795
+  },
+  {
+    "chunk_id": "hsca_rec-0000",
+    "text": "Presidents",
+    "label": "person",
+    "score": 0.578
+  },
+  {
+    "chunk_id": "hsca_rec-0000",
+    "text": "Commission on the Causes and Prevention of Violence",
+    "label": "organization",
+    "score": 0.806
+  },
+  {
+    "chunk_id": "hsca_rec-0000",
+    "text": "Eisenhower Commission",
+    "label": "organization",
+    "score": 0.592
+  },
+  {
+    "chunk_id": "hsca_rec-0000",
+    "text": "America",
+    "label": "location",
+    "score": 0.808
+  },
+  {
+    "chunk_id": "hsca_rec-0000",
+    "text": "Western democracies",
+    "label": "location",
+    "score": 0.562
+  },
+  {
+    "chunk_id": "hsca_rec-0000",
+    "text": "Presidents",
+    "label": "person",
+    "score": 0.593
+  },
+  {
+    "chunk_id": "hsca_rec-0000",
+    "text": "State",
+    "label": "location",
+    "score": 0.587
+  },
+  {
+    "chunk_id": "hsca_rec-0000",
+    "text": "local",
+    "label": "location",
+    "score": 0.527
+  },
+  {
+    "chunk_id": "hsca_rec-0011",
+    "text": "victims",
+    "label": "person",
+    "score": 0.762
+  },
+  {
+    "chunk_id": "hsca_rec-0011",
+    "text": "Federal investigative or law enforcement agencies",
+    "label": "organization",
+    "score": 0.62
+  },
+  {
+    "chunk_id": "hsca_rec-0011",
+    "text": "Federal Government",
+    "label": "organization",
+    "score": 0.547
+  },
+  {
+    "chunk_id": "hsca_rec-0011",
+    "text": "United States",
+    "label": "location",
+    "score": 0.696
+  },
+  {
+    "chunk_id": "hsca_summary-0030",
+    "text": "The appropriate committees of the House",
+    "label": "organization",
+    "score": 0.76
+  },
+  {
+    "chunk_id": "hsca_summary-0030",
+    "text": "witness",
+    "label": "person",
+    "score": 0.692
+  },
+  {
+    "chunk_id": "hsca_summary-0030",
+    "text": "The appropriate committees of the House",
+    "label": "organization",
+    "score": 0.699
+  },
+  {
+    "chunk_id": "hsca_summary-0030",
+    "text": "Judiciary Committee",
+    "label": "organization",
+    "score": 0.743
+  },
+  {
+    "chunk_id": "hsca_summary-0030",
+    "text": "The appropriate committees of the House",
+    "label": "organization",
+    "score": 0.65
+  },
+  {
+    "chunk_id": "hsca_rec-0009",
+    "text": "Judiciary Committee",
+    "label": "organization",
+    "score": 0.741
+  },
+  {
+    "chunk_id": "hsca_rec-0009",
+    "text": "Judiciary Committee",
+    "label": "organization",
+    "score": 0.756
+  },
+  {
+    "chunk_id": "hsca_rec-0009",
+    "text": "Judiciary Committee",
+    "label": "organization",
+    "score": 0.785
+  },
+  {
+    "chunk_id": "hsca_rec-0009",
+    "text": "Justices of the Supreme Court",
+    "label": "person",
+    "score": 0.695
+  },
+  {
+    "chunk_id": "hsca_rec-0009",
+    "text": "Cabinet officers",
+    "label": "person",
+    "score": 0.783
+  },
+  {
+    "chunk_id": "hsca_summary-0016",
+    "text": "Department of Justice",
+    "label": "organization",
+    "score": 0.808
+  },
+  {
+    "chunk_id": "hsca_summary-0016",
+    "text": "Domestic Intelligence Division",
+    "label": "organization",
+    "score": 0.507
+  },
+  {
+    "chunk_id": "hsca_summary-0016",
+    "text": "Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.95
+  },
+  {
+    "chunk_id": "hsca_summary-0016",
+    "text": "Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.943
+  },
+  {
+    "chunk_id": "hsca_summary-0016",
+    "text": "Domestic Intelligence Division",
+    "label": "organization",
+    "score": 0.59
+  },
+  {
+    "chunk_id": "hsca_summary-0016",
+    "text": "Dr. King",
+    "label": "person",
+    "score": 0.961
+  },
+  {
+    "chunk_id": "hsca_summary-0016",
+    "text": "Dr. King",
+    "label": "person",
+    "score": 0.963
+  },
+  {
+    "chunk_id": "hsca_summary-0016",
+    "text": "Department of Justice",
+    "label": "organization",
+    "score": 0.855
+  },
+  {
+    "chunk_id": "hsca_summary-0016",
+    "text": "Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.943
+  },
+  {
+    "chunk_id": "hsca_summary-0016",
+    "text": "James Earl Ray",
+    "label": "person",
+    "score": 0.962
+  },
+  {
+    "chunk_id": "hsca_summary-0016",
+    "text": "Dr. King",
+    "label": "person",
+    "score": 0.975
+  },
+  {
+    "chunk_id": "hsca_summary-0016",
+    "text": "Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.924
+  },
+  {
+    "chunk_id": "hsca_summary-0021",
+    "text": "The Judiciary Committee",
+    "label": "organization",
+    "score": 0.867
+  },
+  {
+    "chunk_id": "hsca_summary-0021",
+    "text": "Chief of State",
+    "label": "person",
+    "score": 0.635
+  },
+  {
+    "chunk_id": "hsca_summary-0021",
+    "text": "American citizen",
+    "label": "person",
+    "score": 0.83
+  },
+  {
+    "chunk_id": "hsca_summary-0021",
+    "text": "American citizen",
+    "label": "person",
+    "score": 0.769
+  },
+  {
+    "chunk_id": "hsca_summary-0021",
+    "text": "United States",
+    "label": "location",
+    "score": 0.915
+  },
+  {
+    "chunk_id": "hsca_summary-0021",
+    "text": "The Judiciary Committee",
+    "label": "organization",
+    "score": 0.817
+  },
+  {
+    "chunk_id": "hsca_summary-0021",
+    "text": "The Judiciary Committee",
+    "label": "organization",
+    "score": 0.813
+  },
+  {
+    "chunk_id": "hsca_rec-0017",
+    "text": "the committee",
+    "label": "organization",
+    "score": 0.872
+  },
+  {
+    "chunk_id": "hsca_rec-0017",
+    "text": "committee",
+    "label": "organization",
+    "score": 0.908
+  },
+  {
+    "chunk_id": "hsca_rec-0017",
+    "text": "Dallas",
+    "label": "location",
+    "score": 0.88
+  },
+  {
+    "chunk_id": "hsca_rec-0017",
+    "text": "committee",
+    "label": "organization",
+    "score": 0.892
+  },
+  {
+    "chunk_id": "hsca_rec-0017",
+    "text": "Dr. King",
+    "label": "person",
+    "score": 0.961
+  },
+  {
+    "chunk_id": "hsca_rec-0017",
+    "text": "committee",
+    "label": "organization",
+    "score": 0.883
+  },
+  {
+    "chunk_id": "hsca_rec-0017",
+    "text": "committee",
+    "label": "organization",
+    "score": 0.91
+  },
+  {
+    "chunk_id": "hsca_summary-0026",
+    "text": "intelligence and investigative agencies",
+    "label": "organization",
+    "score": 0.717
+  },
+  {
+    "chunk_id": "hsca_summary-0026",
+    "text": "United States",
+    "label": "location",
+    "score": 0.891
+  },
+  {
+    "chunk_id": "hsca_summary-0026",
+    "text": "informants",
+    "label": "person",
+    "score": 0.92
+  },
+  {
+    "chunk_id": "hsca_summary-0026",
+    "text": "informants",
+    "label": "person",
+    "score": 0.931
+  },
+  {
+    "chunk_id": "hsca_summary-0026",
+    "text": "intelligence or investigative agencies",
+    "label": "organization",
+    "score": 0.762
+  },
+  {
+    "chunk_id": "hsca_summary-0026",
+    "text": "informant",
+    "label": "person",
+    "score": 0.924
+  },
+  {
+    "chunk_id": "hsca_summary-0026",
+    "text": "informants",
+    "label": "person",
+    "score": 0.944
+  },
+  {
+    "chunk_id": "hsca_summary-0026",
+    "text": "informants",
+    "label": "person",
+    "score": 0.905
+  },
+  {
+    "chunk_id": "hsca_summary-0026",
+    "text": "intelligence or investigative agencies",
+    "label": "organization",
+    "score": 0.727
+  },
+  {
+    "chunk_id": "hsca_summary-0026",
+    "text": "informant",
+    "label": "person",
+    "score": 0.953
+  },
+  {
+    "chunk_id": "hsca_rec-0012",
+    "text": "informants",
+    "label": "person",
+    "score": 0.917
+  },
+  {
+    "chunk_id": "hsca_rec-0012",
+    "text": "informants",
+    "label": "person",
+    "score": 0.927
+  },
+  {
+    "chunk_id": "hsca_rec-0012",
+    "text": "intelligence or investigative agencies",
+    "label": "organization",
+    "score": 0.771
+  },
+  {
+    "chunk_id": "hsca_rec-0012",
+    "text": "informant",
+    "label": "person",
+    "score": 0.92
+  },
+  {
+    "chunk_id": "hsca_rec-0012",
+    "text": "informants",
+    "label": "person",
+    "score": 0.931
+  },
+  {
+    "chunk_id": "hsca_rec-0012",
+    "text": "informants",
+    "label": "person",
+    "score": 0.923
+  },
+  {
+    "chunk_id": "hsca_rec-0012",
+    "text": "intelligence or investigative agencies",
+    "label": "organization",
+    "score": 0.766
+  },
+  {
+    "chunk_id": "hsca_rec-0012",
+    "text": "informant",
+    "label": "person",
+    "score": 0.949
+  },
+  {
+    "chunk_id": "hsca_summary-0018",
+    "text": "Justices of the Supreme Court",
+    "label": "person",
+    "score": 0.636
+  },
+  {
+    "chunk_id": "hsca_summary-0018",
+    "text": "Cabinet officers",
+    "label": "person",
+    "score": 0.67
+  },
+  {
+    "chunk_id": "hsca_summary-0018",
+    "text": "Attorney General",
+    "label": "person",
+    "score": 0.755
+  },
+  {
+    "chunk_id": "hsca_summary-0018",
+    "text": "President",
+    "label": "person",
+    "score": 0.706
+  },
+  {
+    "chunk_id": "hsca_summary-0018",
+    "text": "Federal investigative agencies",
+    "label": "organization",
+    "score": 0.872
+  },
+  {
+    "chunk_id": "hsca_summary-0018",
+    "text": "Federal investigative agencies",
+    "label": "organization",
+    "score": 0.889
+  },
+  {
+    "chunk_id": "hsca_summary-0018",
+    "text": "Federal investigative or law enforcement agencies",
+    "label": "organization",
+    "score": 0.544
+  },
+  {
+    "chunk_id": "hsca_rec-0001",
+    "text": "The Eisenhower Commission",
+    "label": "organization",
+    "score": 0.853
+  },
+  {
+    "chunk_id": "hsca_rec-0001",
+    "text": "prominent political figure",
+    "label": "person",
+    "score": 0.691
+  },
+  {
+    "chunk_id": "hsca_rec-0001",
+    "text": "The Eisenhower Commission",
+    "label": "organization",
+    "score": 0.845
+  },
+  {
+    "chunk_id": "hsca_rec-0001",
+    "text": "United States",
+    "label": "location",
+    "score": 0.776
+  },
+  {
+    "chunk_id": "hsca_summary-0031",
+    "text": "The appropriate committees of the House",
+    "label": "organization",
+    "score": 0.76
+  },
+  {
+    "chunk_id": "hsca_summary-0031",
+    "text": "committees of the House",
+    "label": "organization",
+    "score": 0.643
+  },
+  {
+    "chunk_id": "hsca_summary-0031",
+    "text": "District of Columbia",
+    "label": "location",
+    "score": 0.852
+  },
+  {
+    "chunk_id": "hsca_summary-0031",
+    "text": "The appropriate committees of the House",
+    "label": "organization",
+    "score": 0.672
+  },
+  {
+    "chunk_id": "hsca_summary-0031",
+    "text": "Department of Justice",
+    "label": "organization",
+    "score": 0.9
+  },
+  {
+    "chunk_id": "hsca_summary-0031",
+    "text": "Charles L. Bronson",
+    "label": "person",
+    "score": 0.951
+  },
+  {
+    "chunk_id": "hsca_summary-0031",
+    "text": "President Kennedy",
+    "label": "person",
+    "score": 0.959
+  },
+  {
+    "chunk_id": "hsca_summary-0020",
+    "text": "intelligence and investigative agencies",
+    "label": "organization",
+    "score": 0.59
+  },
+  {
+    "chunk_id": "hsca_summary-0020",
+    "text": "United States",
+    "label": "location",
+    "score": 0.847
+  },
+  {
+    "chunk_id": "hsca_summary-0020",
+    "text": "informants",
+    "label": "person",
+    "score": 0.84
+  },
+  {
+    "chunk_id": "hsca_summary-0020",
+    "text": "informants",
+    "label": "person",
+    "score": 0.827
+  },
+  {
+    "chunk_id": "hsca_summary-0020",
+    "text": "investigative agencies",
+    "label": "organization",
+    "score": 0.545
+  },
+  {
+    "chunk_id": "hsca_summary-0020",
+    "text": "informant",
+    "label": "person",
+    "score": 0.868
+  },
+  {
+    "chunk_id": "hsca_summary-0020",
+    "text": "informant",
+    "label": "person",
+    "score": 0.628
+  },
+  {
+    "chunk_id": "hsca_rec-0016",
+    "text": "President Kennedy",
+    "label": "person",
+    "score": 0.946
+  },
+  {
+    "chunk_id": "hsca_rec-0016",
+    "text": "Dr. King",
+    "label": "person",
+    "score": 0.904
+  },
+  {
+    "chunk_id": "hsca_rec-0016",
+    "text": "Federal agencies",
+    "label": "organization",
+    "score": 0.819
+  },
+  {
+    "chunk_id": "hsca_summary-0022",
+    "text": "Justices of the Supreme Court",
+    "label": "person",
+    "score": 0.636
+  },
+  {
+    "chunk_id": "hsca_summary-0022",
+    "text": "Cabinet officers",
+    "label": "person",
+    "score": 0.67
+  },
+  {
+    "chunk_id": "hsca_summary-0022",
+    "text": "Attorney General",
+    "label": "person",
+    "score": 0.755
+  },
+  {
+    "chunk_id": "hsca_summary-0022",
+    "text": "President",
+    "label": "person",
+    "score": 0.706
+  },
+  {
+    "chunk_id": "hsca_summary-0022",
+    "text": "Federal investigative agencies",
+    "label": "organization",
+    "score": 0.872
+  },
+  {
+    "chunk_id": "hsca_summary-0022",
+    "text": "Federal investigative agencies",
+    "label": "organization",
+    "score": 0.889
+  },
+  {
+    "chunk_id": "hsca_summary-0022",
+    "text": "Federal investigative or law enforcement agencies",
+    "label": "organization",
+    "score": 0.544
+  },
+  {
+    "chunk_id": "hsca_summary-0027",
+    "text": "investigative agency",
+    "label": "organization",
+    "score": 0.702
+  },
+  {
+    "chunk_id": "hsca_rec-0019",
+    "text": "Dallas",
+    "label": "location",
+    "score": 0.963
+  },
+  {
+    "chunk_id": "hsca_rec-0019",
+    "text": "Warren Commission",
+    "label": "organization",
+    "score": 0.636
+  },
+  {
+    "chunk_id": "hsca_rec-0019",
+    "text": "Department of Justice",
+    "label": "organization",
+    "score": 0.969
+  },
+  {
+    "chunk_id": "hsca_rec-0019",
+    "text": "Dr. King",
+    "label": "person",
+    "score": 0.971
+  },
+  {
+    "chunk_id": "hsca_rec-0019",
+    "text": "Department of Justice",
+    "label": "organization",
+    "score": 0.967
+  },
+  {
+    "chunk_id": "hsca_rec-0019",
+    "text": "Department of Justice",
+    "label": "organization",
+    "score": 0.968
+  },
+  {
+    "chunk_id": "hsca_summary-0017",
+    "text": "The Judiciary Committee",
+    "label": "organization",
+    "score": 0.827
+  },
+  {
+    "chunk_id": "hsca_summary-0017",
+    "text": "Chief of State",
+    "label": "person",
+    "score": 0.637
+  },
+  {
+    "chunk_id": "hsca_summary-0017",
+    "text": "American citizen",
+    "label": "person",
+    "score": 0.829
+  },
+  {
+    "chunk_id": "hsca_summary-0017",
+    "text": "American citizen",
+    "label": "person",
+    "score": 0.758
+  },
+  {
+    "chunk_id": "hsca_summary-0017",
+    "text": "United States",
+    "label": "location",
+    "score": 0.913
+  },
+  {
+    "chunk_id": "hsca_summary-0017",
+    "text": "Judiciary Committee",
+    "label": "organization",
+    "score": 0.78
+  },
+  {
+    "chunk_id": "hsca_summary-0017",
+    "text": "Judiciary Committee",
+    "label": "organization",
+    "score": 0.814
+  },
+  {
+    "chunk_id": "hsca_summary-0028",
+    "text": "The Judiciary Committee",
+    "label": "organization",
+    "score": 0.765
+  },
+  {
+    "chunk_id": "hsca_summary-0028",
+    "text": "The Judiciary Committee",
+    "label": "organization",
+    "score": 0.731
+  },
+  {
+    "chunk_id": "hsca_summary-0028",
+    "text": "special prosecutor",
+    "label": "person",
+    "score": 0.556
+  },
+  {
+    "chunk_id": "hsca_summary-0028",
+    "text": "The Judiciary Committee",
+    "label": "organization",
+    "score": 0.711
+  },
+  {
+    "chunk_id": "hsca_summary-0028",
+    "text": "The Judiciary Committee",
+    "label": "organization",
+    "score": 0.706
+  },
+  {
+    "chunk_id": "hsca_summary-0028",
+    "text": "special prosecutor",
+    "label": "person",
+    "score": 0.512
+  },
+  {
+    "chunk_id": "hsca_rec-0007",
+    "text": "offender",
+    "label": "person",
+    "score": 0.753
+  },
+  {
+    "chunk_id": "hsca_rec-0007",
+    "text": "American citizen",
+    "label": "person",
+    "score": 0.874
+  },
+  {
+    "chunk_id": "hsca_rec-0007",
+    "text": "American citizen",
+    "label": "person",
+    "score": 0.85
+  },
+  {
+    "chunk_id": "hsca_rec-0007",
+    "text": "offender",
+    "label": "person",
+    "score": 0.74
+  },
+  {
+    "chunk_id": "hsca_rec-0007",
+    "text": "United States",
+    "label": "location",
+    "score": 0.93
+  },
+  {
+    "chunk_id": "hsca_rec-0002",
+    "text": "Eisenhower Commission",
+    "label": "organization",
+    "score": 0.728
+  },
+  {
+    "chunk_id": "hsca_rec-0002",
+    "text": "United States",
+    "label": "location",
+    "score": 0.858
+  },
+  {
+    "chunk_id": "hsca_rec-0002",
+    "text": "United States",
+    "label": "location",
+    "score": 0.895
+  },
+  {
+    "chunk_id": "hsca_rec-0002",
+    "text": "Andrew Jackson",
+    "label": "person",
+    "score": 0.926
+  },
+  {
+    "chunk_id": "hsca_summary-0010",
+    "text": "The Warren Commission",
+    "label": "organization",
+    "score": 0.821
+  },
+  {
+    "chunk_id": "hsca_summary-0010",
+    "text": "The Warren Commission",
+    "label": "organization",
+    "score": 0.794
+  },
+  {
+    "chunk_id": "hsca_summary-0010",
+    "text": "Lee Harvey Oswald",
+    "label": "person",
+    "score": 0.98
+  },
+  {
+    "chunk_id": "hsca_summary-0010",
+    "text": "The Warren Commission",
+    "label": "organization",
+    "score": 0.776
+  },
+  {
+    "chunk_id": "hsca_summary-0010",
+    "text": "President",
+    "label": "person",
+    "score": 0.606
+  },
+  {
+    "chunk_id": "hsca_summary-0010",
+    "text": "The Warren Commission",
+    "label": "organization",
+    "score": 0.753
+  },
+  {
+    "chunk_id": "hsca_summary-0010",
+    "text": "The Warren Commission",
+    "label": "organization",
+    "score": 0.751
+  },
+  {
+    "chunk_id": "hsca_summary-0010",
+    "text": "The Warren Commission",
+    "label": "organization",
+    "score": 0.761
+  },
+  {
+    "chunk_id": "hsca_summary-0010",
+    "text": "Lee Harvey Oswald",
+    "label": "person",
+    "score": 0.978
+  },
+  {
+    "chunk_id": "hsca_1d-0006",
+    "text": "Mexico City",
+    "label": "location",
+    "score": 0.73
+  },
+  {
+    "chunk_id": "hsca_1d-0006",
+    "text": "Dallas, Tex.",
+    "label": "location",
+    "score": 0.855
+  },
+  {
+    "chunk_id": "hsca_1d-0006",
+    "text": "Lee Harvey Oswald",
+    "label": "person",
+    "score": 0.968
+  },
+  {
+    "chunk_id": "hsca_1d-0006",
+    "text": "FBI",
+    "label": "organization",
+    "score": 0.548
+  },
+  {
+    "chunk_id": "hsca_1d-0006",
+    "text": "CIA",
+    "label": "organization",
+    "score": 0.578
+  },
+  {
+    "chunk_id": "hsca_1d-0006",
+    "text": "Warren Commission",
+    "label": "organization",
+    "score": 0.549
+  },
+  {
+    "chunk_id": "hsca_rec-0004",
+    "text": "Washington, D.C.",
+    "label": "location",
+    "score": 0.889
+  },
+  {
+    "chunk_id": "hsca_rec-0004",
+    "text": "Blair House",
+    "label": "location",
+    "score": 0.656
+  },
+  {
+    "chunk_id": "hsca_rec-0004",
+    "text": "John F. Kennedy",
+    "label": "person",
+    "score": 0.954
+  },
+  {
+    "chunk_id": "hsca_rec-0004",
+    "text": "Lee H. Oswald",
+    "label": "person",
+    "score": 0.922
+  },
+  {
+    "chunk_id": "hsca_rec-0004",
+    "text": "Dallas, Tex.",
+    "label": "location",
+    "score": 0.827
+  },
+  {
+    "chunk_id": "hsca_rec-0004",
+    "text": "Dallas",
+    "label": "location",
+    "score": 0.679
+  },
+  {
+    "chunk_id": "hsca_rec-0004",
+    "text": "Robert Kennedy",
+    "label": "person",
+    "score": 0.94
+  },
+  {
+    "chunk_id": "hsca_rec-0004",
+    "text": "Sirhan Sirhan",
+    "label": "person",
+    "score": 0.831
+  },
+  {
+    "chunk_id": "hsca_rec-0004",
+    "text": "Los Angeles, Calif.",
+    "label": "location",
+    "score": 0.814
+  },
+  {
+    "chunk_id": "hsca_rec-0004",
+    "text": "National Commission on the Causes and Prevention of Violence",
+    "label": "organization",
+    "score": 0.589
+  },
+  {
+    "chunk_id": "hsca_summary-0002",
+    "text": "President Kennedy",
+    "label": "person",
+    "score": 0.658
+  },
+  {
+    "chunk_id": "hsca_summary-0002",
+    "text": "Texas School Book Depository building",
+    "label": "location",
+    "score": 0.868
+  },
+  {
+    "chunk_id": "hsca_summary-0002",
+    "text": "Lee Harvey Oswald",
+    "label": "person",
+    "score": 0.977
+  },
+  {
+    "chunk_id": "hsca_summary-0002",
+    "text": "Texas School Book Depository building",
+    "label": "location",
+    "score": 0.875
+  },
+  {
+    "chunk_id": "hsca_summary-0002",
+    "text": "Lee Harvey Oswald",
+    "label": "person",
+    "score": 0.979
+  },
+  {
+    "chunk_id": "hsca_summary-0002",
+    "text": "Texas School Book Depository building",
+    "label": "location",
+    "score": 0.893
+  },
+  {
+    "chunk_id": "hsca_summary-0002",
+    "text": "Lee Harvey Oswald",
+    "label": "person",
+    "score": 0.977
+  },
+  {
+    "chunk_id": "hsca_summary-0002",
+    "text": "President Kennedy",
+    "label": "person",
+    "score": 0.756
+  },
+  {
+    "chunk_id": "hsca_summary-0002",
+    "text": "President John F. Kennedy",
+    "label": "person",
+    "score": 0.827
+  },
+  {
+    "chunk_id": "hsca_summary-0004",
+    "text": "The committee",
+    "label": "organization",
+    "score": 0.813
+  },
+  {
+    "chunk_id": "hsca_summary-0004",
+    "text": "Soviet Government",
+    "label": "organization",
+    "score": 0.54
+  },
+  {
+    "chunk_id": "hsca_summary-0004",
+    "text": "President Kennedy",
+    "label": "person",
+    "score": 0.987
+  },
+  {
+    "chunk_id": "hsca_summary-0004",
+    "text": "The committee",
+    "label": "organization",
+    "score": 0.808
+  },
+  {
+    "chunk_id": "hsca_summary-0004",
+    "text": "Cuban Government",
+    "label": "organization",
+    "score": 0.558
+  },
+  {
+    "chunk_id": "hsca_summary-0004",
+    "text": "President Kennedy",
+    "label": "person",
+    "score": 0.986
+  },
+  {
+    "chunk_id": "hsca_summary-0004",
+    "text": "The committee",
+    "label": "organization",
+    "score": 0.821
+  },
+  {
+    "chunk_id": "hsca_summary-0004",
+    "text": "anti-Castro Cuban groups",
+    "label": "organization",
+    "score": 0.733
+  },
+  {
+    "chunk_id": "hsca_summary-0004",
+    "text": "President Kennedy",
+    "label": "person",
+    "score": 0.985
+  },
+  {
+    "chunk_id": "hsca_summary-0004",
+    "text": "The committee",
+    "label": "organization",
+    "score": 0.867
+  },
+  {
+    "chunk_id": "hsca_summary-0004",
+    "text": "national syndicate of organized crime",
+    "label": "organization",
+    "score": 0.787
+  },
+  {
+    "chunk_id": "hsca_summary-0004",
+    "text": "President Kennedy",
+    "label": "person",
+    "score": 0.984
+  },
+  {
+    "chunk_id": "hsca_summary-0006",
+    "text": "President John F. Kennedy",
+    "label": "person",
+    "score": 0.958
+  },
+  {
+    "chunk_id": "hsca_summary-0006",
+    "text": "Lee Harvey Oswald",
+    "label": "person",
+    "score": 0.966
+  },
+  {
+    "chunk_id": "hsca_summary-0006",
+    "text": "President John F. Kennedy",
+    "label": "person",
+    "score": 0.952
+  },
+  {
+    "chunk_id": "hsca_summary-0006",
+    "text": "Secret Service",
+    "label": "organization",
+    "score": 0.877
+  },
+  {
+    "chunk_id": "hsca_summary-0006",
+    "text": "Secret Service",
+    "label": "organization",
+    "score": 0.898
+  },
+  {
+    "chunk_id": "hsca_summary-0006",
+    "text": "Secret Service",
+    "label": "organization",
+    "score": 0.907
+  },
+  {
+    "chunk_id": "hsca_summary-0006",
+    "text": "Dallas",
+    "label": "location",
+    "score": 0.95
+  },
+  {
+    "chunk_id": "hsca_summary-0006",
+    "text": "Secret Service",
+    "label": "organization",
+    "score": 0.85
+  },
+  {
+    "chunk_id": "hsca_summary-0006",
+    "text": "Secret Service",
+    "label": "organization",
+    "score": 0.898
+  },
+  {
+    "chunk_id": "hsca_summary-0006",
+    "text": "Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.775
+  },
+  {
+    "chunk_id": "hsca_1d-0003",
+    "text": "FBI",
+    "label": "organization",
+    "score": 0.673
+  },
+  {
+    "chunk_id": "hsca_1d-0003",
+    "text": "FBI",
+    "label": "organization",
+    "score": 0.59
+  },
+  {
+    "chunk_id": "hsca_1d-0003",
+    "text": "FBI",
+    "label": "organization",
+    "score": 0.661
+  },
+  {
+    "chunk_id": "hsca_1d-0003",
+    "text": "President",
+    "label": "person",
+    "score": 0.78
+  },
+  {
+    "chunk_id": "hsca_1d-0003",
+    "text": "Mexico",
+    "label": "location",
+    "score": 0.717
+  },
+  {
+    "chunk_id": "hsca_1d-0003",
+    "text": "President Kennedy",
+    "label": "person",
+    "score": 0.96
+  },
+  {
+    "chunk_id": "hsca_1d-0003",
+    "text": "CIA",
+    "label": "organization",
+    "score": 0.514
+  },
+  {
+    "chunk_id": "hsca_summary-0001",
+    "text": "Lee Harvey Oswald",
+    "label": "person",
+    "score": 0.976
+  },
+  {
+    "chunk_id": "hsca_summary-0001",
+    "text": "President John F. Kennedy",
+    "label": "person",
+    "score": 0.864
+  },
+  {
+    "chunk_id": "hsca_summary-0001",
+    "text": "President Kennedy",
+    "label": "person",
+    "score": 0.711
+  },
+  {
+    "chunk_id": "hsca_summary-0001",
+    "text": "President Kennedy",
+    "label": "person",
+    "score": 0.89
+  },
+  {
+    "chunk_id": "hsca_summary-0001",
+    "text": "Texas School Book Depository building",
+    "label": "location",
+    "score": 0.889
+  },
+  {
+    "chunk_id": "hsca_summary-0001",
+    "text": "Lee Harvey Oswald",
+    "label": "person",
+    "score": 0.975
+  },
+  {
+    "chunk_id": "hsca_summary-0001",
+    "text": "Texas School Book Depository building",
+    "label": "location",
+    "score": 0.842
+  },
+  {
+    "chunk_id": "hsca_summary-0001",
+    "text": "Lee Harvey Oswald",
+    "label": "person",
+    "score": 0.97
+  },
+  {
+    "chunk_id": "hsca_summary-0001",
+    "text": "Texas School Book Depository building",
+    "label": "location",
+    "score": 0.856
+  },
+  {
+    "chunk_id": "hsca_summary-0001",
+    "text": "Lee Harvey Oswald",
+    "label": "person",
+    "score": 0.966
+  },
+  {
+    "chunk_id": "hsca_summary-0001",
+    "text": "President Kennedy",
+    "label": "person",
+    "score": 0.619
+  },
+  {
+    "chunk_id": "hsca_summary-0013",
+    "text": "Dr. King",
+    "label": "person",
+    "score": 0.953
+  },
+  {
+    "chunk_id": "hsca_summary-0013",
+    "text": "Dr. King",
+    "label": "person",
+    "score": 0.964
+  },
+  {
+    "chunk_id": "hsca_summary-0013",
+    "text": "422 1/2 South Main Street",
+    "label": "location",
+    "score": 0.926
+  },
+  {
+    "chunk_id": "hsca_summary-0013",
+    "text": "Memphis, Tenn.",
+    "label": "location",
+    "score": 0.836
+  },
+  {
+    "chunk_id": "hsca_summary-0013",
+    "text": "James Earl Ray",
+    "label": "person",
+    "score": 0.963
+  },
+  {
+    "chunk_id": "hsca_summary-0013",
+    "text": "Dr. King",
+    "label": "person",
+    "score": 0.969
+  },
+  {
+    "chunk_id": "hsca_summary-0013",
+    "text": "Birmingham, Ala.",
+    "label": "location",
+    "score": 0.708
+  },
+  {
+    "chunk_id": "hsca_summary-0013",
+    "text": "Memphis, Tenn.",
+    "label": "location",
+    "score": 0.852
+  },
+  {
+    "chunk_id": "hsca_summary-0013",
+    "text": "422 1/2 South Main Street",
+    "label": "location",
+    "score": 0.924
+  },
+  {
+    "chunk_id": "hsca_summary-0013",
+    "text": "424 South Main Street",
+    "label": "location",
+    "score": 0.839
+  },
+  {
+    "chunk_id": "hsca_summary-0013",
+    "text": "James Earl Ray",
+    "label": "person",
+    "score": 0.979
+  },
+  {
+    "chunk_id": "hsca_summary-0013",
+    "text": "Dr. King",
+    "label": "person",
+    "score": 0.968
+  },
+  {
+    "chunk_id": "hsca_summary-0013",
+    "text": "James Earl Ray",
+    "label": "person",
+    "score": 0.981
+  },
+  {
+    "chunk_id": "hsca_summary-0013",
+    "text": "James Earl Ray",
+    "label": "person",
+    "score": 0.969
+  },
+  {
+    "chunk_id": "hsca_summary-0013",
+    "text": "James Earl Ray",
+    "label": "person",
+    "score": 0.982
+  },
+  {
+    "chunk_id": "hsca_summary-0013",
+    "text": "Dr. King",
+    "label": "person",
+    "score": 0.96
+  },
+  {
+    "chunk_id": "hsca_rec-0003",
+    "text": "Richard Lawrence",
+    "label": "person",
+    "score": 0.797
+  },
+  {
+    "chunk_id": "hsca_rec-0003",
+    "text": "Washington, D.C.",
+    "label": "location",
+    "score": 0.662
+  },
+  {
+    "chunk_id": "hsca_rec-0003",
+    "text": "Abraham Lincoln",
+    "label": "person",
+    "score": 0.901
+  },
+  {
+    "chunk_id": "hsca_rec-0003",
+    "text": "John W. Booth",
+    "label": "person",
+    "score": 0.773
+  },
+  {
+    "chunk_id": "hsca_rec-0003",
+    "text": "James Garfield",
+    "label": "person",
+    "score": 0.912
+  },
+  {
+    "chunk_id": "hsca_rec-0003",
+    "text": "Charles Guiteau",
+    "label": "person",
+    "score": 0.796
+  },
+  {
+    "chunk_id": "hsca_rec-0003",
+    "text": "Republican party",
+    "label": "organization",
+    "score": 0.644
+  },
+  {
+    "chunk_id": "hsca_rec-0003",
+    "text": "William McKinley",
+    "label": "person",
+    "score": 0.928
+  },
+  {
+    "chunk_id": "hsca_rec-0003",
+    "text": "Leon F. Czolgosz",
+    "label": "person",
+    "score": 0.764
+  },
+  {
+    "chunk_id": "hsca_rec-0003",
+    "text": "Buffalo, N.Y.",
+    "label": "location",
+    "score": 0.628
+  },
+  {
+    "chunk_id": "hsca_rec-0003",
+    "text": "Theodore Roosevelt",
+    "label": "person",
+    "score": 0.9
+  },
+  {
+    "chunk_id": "hsca_rec-0003",
+    "text": "John Schrank",
+    "label": "person",
+    "score": 0.723
+  },
+  {
+    "chunk_id": "hsca_rec-0003",
+    "text": "Milwaukee, Wis.",
+    "label": "location",
+    "score": 0.697
+  },
+  {
+    "chunk_id": "hsca_rec-0003",
+    "text": "Franklin D. Roosevelt",
+    "label": "person",
+    "score": 0.893
+  },
+  {
+    "chunk_id": "hsca_rec-0003",
+    "text": "Guiseppe Zangara",
+    "label": "person",
+    "score": 0.751
+  },
+  {
+    "chunk_id": "hsca_rec-0003",
+    "text": "Miami, Fla.",
+    "label": "location",
+    "score": 0.687
+  },
+  {
+    "chunk_id": "hsca_rec-0003",
+    "text": "Harry S. Truman",
+    "label": "person",
+    "score": 0.844
+  },
+  {
+    "chunk_id": "hsca_rec-0003",
+    "text": "Oscar Collazo",
+    "label": "person",
+    "score": 0.664
+  },
+  {
+    "chunk_id": "hsca_rec-0003",
+    "text": "Griselio Torresola",
+    "label": "person",
+    "score": 0.614
+  },
+  {
+    "chunk_id": "hsca_summary-0029",
+    "text": "alleged offender",
+    "label": "person",
+    "score": 0.697
+  },
+  {
+    "chunk_id": "hsca_summary-0029",
+    "text": "Government",
+    "label": "organization",
+    "score": 0.647
+  },
+  {
+    "chunk_id": "hsca_1d-0008",
+    "text": "Abraham Lincoln",
+    "label": "person",
+    "score": 0.96
+  },
+  {
+    "chunk_id": "hsca_1d-0008",
+    "text": "military commission",
+    "label": "organization",
+    "score": 0.649
+  },
+  {
+    "chunk_id": "hsca_1d-0008",
+    "text": "John Wilkes Booth",
+    "label": "person",
+    "score": 0.973
+  },
+  {
+    "chunk_id": "hsca_1d-0008",
+    "text": "James A. Garfield",
+    "label": "person",
+    "score": 0.945
+  },
+  {
+    "chunk_id": "hsca_1d-0008",
+    "text": "William McKinley",
+    "label": "person",
+    "score": 0.956
+  },
+  {
+    "chunk_id": "hsca_1d-0008",
+    "text": "courts of law",
+    "label": "location",
+    "score": 0.526
+  },
+  {
+    "chunk_id": "hsca_1d-0008",
+    "text": "President Kennedy",
+    "label": "person",
+    "score": 0.738
+  },
+  {
+    "chunk_id": "hsca_1d-0008",
+    "text": "underworld",
+    "label": "location",
+    "score": 0.508
+  },
+  {
+    "chunk_id": "hsca_summary-0003",
+    "text": "President John F. Kennedy",
+    "label": "person",
+    "score": 0.843
+  },
+  {
+    "chunk_id": "hsca_summary-0003",
+    "text": "Soviet Government",
+    "label": "organization",
+    "score": 0.52
+  },
+  {
+    "chunk_id": "hsca_summary-0003",
+    "text": "President Kennedy",
+    "label": "person",
+    "score": 0.815
+  },
+  {
+    "chunk_id": "hsca_summary-0003",
+    "text": "Cuban Government",
+    "label": "organization",
+    "score": 0.561
+  },
+  {
+    "chunk_id": "hsca_summary-0003",
+    "text": "President Kennedy",
+    "label": "person",
+    "score": 0.845
+  },
+  {
+    "chunk_id": "hsca_summary-0003",
+    "text": "anti-Castro Cuban groups",
+    "label": "organization",
+    "score": 0.517
+  },
+  {
+    "chunk_id": "hsca_summary-0003",
+    "text": "President Kennedy",
+    "label": "person",
+    "score": 0.867
+  },
+  {
+    "chunk_id": "hsca_summary-0003",
+    "text": "The committee",
+    "label": "organization",
+    "score": 0.525
+  },
+  {
+    "chunk_id": "hsca_summary-0003",
+    "text": "national syndicate of organized crime",
+    "label": "organization",
+    "score": 0.576
+  },
+  {
+    "chunk_id": "hsca_summary-0003",
+    "text": "President Kennedy",
+    "label": "person",
+    "score": 0.872
+  },
+  {
+    "chunk_id": "hsca_summary-0003",
+    "text": "Secret Service",
+    "label": "organization",
+    "score": 0.664
+  },
+  {
+    "chunk_id": "hsca_summary-0003",
+    "text": "Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.866
+  },
+  {
+    "chunk_id": "hsca_summary-0003",
+    "text": "Central Intelligence Agency",
+    "label": "organization",
+    "score": 0.896
+  },
+  {
+    "chunk_id": "hsca_summary-0003",
+    "text": "President Kennedy",
+    "label": "person",
+    "score": 0.851
+  },
+  {
+    "chunk_id": "hsca_1d-0004",
+    "text": "CIA",
+    "label": "organization",
+    "score": 0.97
+  },
+  {
+    "chunk_id": "hsca_1d-0004",
+    "text": "CIA",
+    "label": "organization",
+    "score": 0.684
+  },
+  {
+    "chunk_id": "hsca_1d-0004",
+    "text": "Oswald",
+    "label": "person",
+    "score": 0.982
+  },
+  {
+    "chunk_id": "hsca_1d-0004",
+    "text": "Mexico City",
+    "label": "location",
+    "score": 0.896
+  },
+  {
+    "chunk_id": "hsca_1d-0004",
+    "text": "CIA",
+    "label": "organization",
+    "score": 0.951
+  },
+  {
+    "chunk_id": "hsca_1d-0004",
+    "text": "Warren Commission",
+    "label": "organization",
+    "score": 0.524
+  },
+  {
+    "chunk_id": "hsca_1d-0004",
+    "text": "CIA",
+    "label": "organization",
+    "score": 0.853
+  },
+  {
+    "chunk_id": "hsca_1d-0004",
+    "text": "CIA",
+    "label": "organization",
+    "score": 0.672
+  },
+  {
+    "chunk_id": "hsca_1d-0004",
+    "text": "Oswald",
+    "label": "person",
+    "score": 0.972
+  },
+  {
+    "chunk_id": "hsca_1d-0004",
+    "text": "Mexico City",
+    "label": "location",
+    "score": 0.874
+  },
+  {
+    "chunk_id": "hsca_1d-0004",
+    "text": "CIA",
+    "label": "organization",
+    "score": 0.963
+  },
+  {
+    "chunk_id": "hsca_1d-0004",
+    "text": "CIA",
+    "label": "organization",
+    "score": 0.944
+  },
+  {
+    "chunk_id": "hsca_1d-0004",
+    "text": "NSC",
+    "label": "organization",
+    "score": 0.662
+  },
+  {
+    "chunk_id": "hsca_1d-0004",
+    "text": "NSC",
+    "label": "organization",
+    "score": 0.766
+  },
+  {
+    "chunk_id": "hsca_summary-0007",
+    "text": "The Secret Service",
+    "label": "organization",
+    "score": 0.788
+  },
+  {
+    "chunk_id": "hsca_summary-0007",
+    "text": "The Secret Service",
+    "label": "organization",
+    "score": 0.726
+  },
+  {
+    "chunk_id": "hsca_summary-0007",
+    "text": "the Secret Service",
+    "label": "organization",
+    "score": 0.749
+  },
+  {
+    "chunk_id": "hsca_summary-0007",
+    "text": "President",
+    "label": "person",
+    "score": 0.946
+  },
+  {
+    "chunk_id": "hsca_summary-0007",
+    "text": "Dallas",
+    "label": "location",
+    "score": 0.97
+  },
+  {
+    "chunk_id": "hsca_summary-0007",
+    "text": "Secret Service",
+    "label": "organization",
+    "score": 0.687
+  },
+  {
+    "chunk_id": "hsca_summary-0007",
+    "text": "President",
+    "label": "person",
+    "score": 0.919
+  },
+  {
+    "chunk_id": "hsca_summary-0007",
+    "text": "sniper",
+    "label": "person",
+    "score": 0.502
+  },
+  {
+    "chunk_id": "hsca_summary-0007",
+    "text": "the Secret Service",
+    "label": "organization",
+    "score": 0.743
+  },
+  {
+    "chunk_id": "hsca_summary-0007",
+    "text": "Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.907
+  },
+  {
+    "chunk_id": "hsca_summary-0007",
+    "text": "Department of Justice",
+    "label": "organization",
+    "score": 0.871
+  },
+  {
+    "chunk_id": "hsca_summary-0007",
+    "text": "Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.923
+  },
+  {
+    "chunk_id": "hsca_summary-0012",
+    "text": "James Earl Ray",
+    "label": "person",
+    "score": 0.961
+  },
+  {
+    "chunk_id": "hsca_summary-0012",
+    "text": "Dr. Martin Luther King, Jr.",
+    "label": "person",
+    "score": 0.641
+  },
+  {
+    "chunk_id": "hsca_summary-0012",
+    "text": "422 1/2 South Main Street",
+    "label": "location",
+    "score": 0.92
+  },
+  {
+    "chunk_id": "hsca_summary-0012",
+    "text": "Memphis, Tenn.",
+    "label": "location",
+    "score": 0.817
+  },
+  {
+    "chunk_id": "hsca_summary-0012",
+    "text": "James Earl Ray",
+    "label": "person",
+    "score": 0.935
+  },
+  {
+    "chunk_id": "hsca_summary-0012",
+    "text": "Birmingham, Ala.",
+    "label": "location",
+    "score": 0.718
+  },
+  {
+    "chunk_id": "hsca_summary-0012",
+    "text": "Memphis, Tenn.",
+    "label": "location",
+    "score": 0.841
+  },
+  {
+    "chunk_id": "hsca_summary-0012",
+    "text": "422 1/2 South Main Street",
+    "label": "location",
+    "score": 0.92
+  },
+  {
+    "chunk_id": "hsca_summary-0012",
+    "text": "424 South Main Street",
+    "label": "location",
+    "score": 0.838
+  },
+  {
+    "chunk_id": "hsca_summary-0012",
+    "text": "James Earl Ray",
+    "label": "person",
+    "score": 0.945
+  },
+  {
+    "chunk_id": "hsca_summary-0012",
+    "text": "James Earl Ray",
+    "label": "person",
+    "score": 0.945
+  },
+  {
+    "chunk_id": "hsca_summary-0012",
+    "text": "James Earl Ray",
+    "label": "person",
+    "score": 0.911
+  },
+  {
+    "chunk_id": "hsca_summary-0012",
+    "text": "James Earl Ray",
+    "label": "person",
+    "score": 0.95
+  },
+  {
+    "chunk_id": "hsca_summary-0023",
+    "text": "Justices of the Supreme Court",
+    "label": "person",
+    "score": 0.613
+  },
+  {
+    "chunk_id": "hsca_summary-0023",
+    "text": "Cabinet officers",
+    "label": "person",
+    "score": 0.647
+  },
+  {
+    "chunk_id": "hsca_summary-0023",
+    "text": "Attorney General",
+    "label": "person",
+    "score": 0.789
+  },
+  {
+    "chunk_id": "hsca_summary-0023",
+    "text": "President",
+    "label": "person",
+    "score": 0.785
+  },
+  {
+    "chunk_id": "hsca_summary-0023",
+    "text": "Federal investigative agencies",
+    "label": "organization",
+    "score": 0.735
+  },
+  {
+    "chunk_id": "hsca_rec-0015",
+    "text": "alleged offender",
+    "label": "person",
+    "score": 0.572
+  },
+  {
+    "chunk_id": "hsca_rec-0015",
+    "text": "Dallas",
+    "label": "location",
+    "score": 0.885
+  },
+  {
+    "chunk_id": "hsca_rec-0015",
+    "text": "Federal intelligence and law enforcement agencies",
+    "label": "organization",
+    "score": 0.667
+  },
+  {
+    "chunk_id": "hsca_summary-0008",
+    "text": "The Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.884
+  },
+  {
+    "chunk_id": "hsca_summary-0008",
+    "text": "Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.905
+  },
+  {
+    "chunk_id": "hsca_summary-0008",
+    "text": "Lee Harvey Oswald",
+    "label": "person",
+    "score": 0.986
+  },
+  {
+    "chunk_id": "hsca_summary-0008",
+    "text": "Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.91
+  },
+  {
+    "chunk_id": "hsca_summary-0008",
+    "text": "Lee Harvey Oswald",
+    "label": "person",
+    "score": 0.989
+  },
+  {
+    "chunk_id": "hsca_summary-0008",
+    "text": "Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.887
+  },
+  {
+    "chunk_id": "hsca_summary-0008",
+    "text": "President",
+    "label": "person",
+    "score": 0.646
+  },
+  {
+    "chunk_id": "hsca_summary-0008",
+    "text": "Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.875
+  },
+  {
+    "chunk_id": "hsca_summary-0008",
+    "text": "Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.914
+  },
+  {
+    "chunk_id": "hsca_summary-0008",
+    "text": "Lee Harvey Oswald",
+    "label": "person",
+    "score": 0.986
+  },
+  {
+    "chunk_id": "hsca_rec-0010",
+    "text": "Attorney General",
+    "label": "person",
+    "score": 0.863
+  },
+  {
+    "chunk_id": "hsca_rec-0010",
+    "text": "President",
+    "label": "person",
+    "score": 0.846
+  },
+  {
+    "chunk_id": "hsca_rec-0010",
+    "text": "Federal investigative agencies",
+    "label": "organization",
+    "score": 0.926
+  },
+  {
+    "chunk_id": "hsca_rec-0010",
+    "text": "Federal investigative agencies",
+    "label": "organization",
+    "score": 0.919
+  },
+  {
+    "chunk_id": "hsca_1d-0009",
+    "text": "Oswald",
+    "label": "person",
+    "score": 0.95
+  },
+  {
+    "chunk_id": "hsca_1d-0009",
+    "text": "Ruby",
+    "label": "person",
+    "score": 0.932
+  },
+  {
+    "chunk_id": "hsca_1d-0009",
+    "text": "President",
+    "label": "person",
+    "score": 0.716
+  },
+  {
+    "chunk_id": "hsca_1d-0009",
+    "text": "CIA",
+    "label": "organization",
+    "score": 0.941
+  },
+  {
+    "chunk_id": "hsca_1d-0009",
+    "text": "Castro",
+    "label": "person",
+    "score": 0.905
+  },
+  {
+    "chunk_id": "hsca_1d-0009",
+    "text": "CIA",
+    "label": "organization",
+    "score": 0.937
+  },
+  {
+    "chunk_id": "hsca_1d-0009",
+    "text": "Caribbean",
+    "label": "location",
+    "score": 0.931
+  },
+  {
+    "chunk_id": "hsca_1d-0011",
+    "text": "Oswald",
+    "label": "person",
+    "score": 0.973
+  },
+  {
+    "chunk_id": "hsca_1d-0011",
+    "text": "New Orleans",
+    "label": "location",
+    "score": 0.903
+  },
+  {
+    "chunk_id": "hsca_1d-0011",
+    "text": "Oswald",
+    "label": "person",
+    "score": 0.961
+  },
+  {
+    "chunk_id": "hsca_1d-0011",
+    "text": "Soviet Union",
+    "label": "location",
+    "score": 0.661
+  },
+  {
+    "chunk_id": "hsca_1d-0011",
+    "text": "Jack Ruby",
+    "label": "person",
+    "score": 0.92
+  },
+  {
+    "chunk_id": "hsca_1d-0011",
+    "text": "CIA-Mafia",
+    "label": "organization",
+    "score": 0.534
+  },
+  {
+    "chunk_id": "hsca_1d-0011",
+    "text": "Castro",
+    "label": "person",
+    "score": 0.844
+  },
+  {
+    "chunk_id": "hsca_1d-0011",
+    "text": "Secret Service",
+    "label": "organization",
+    "score": 0.683
+  },
+  {
+    "chunk_id": "hsca_1d-0011",
+    "text": "FBI",
+    "label": "organization",
+    "score": 0.714
+  },
+  {
+    "chunk_id": "hsca_1d-0011",
+    "text": "Director Hoover",
+    "label": "person",
+    "score": 0.896
+  },
+  {
+    "chunk_id": "hsca_1d-0011",
+    "text": "Oswald",
+    "label": "person",
+    "score": 0.934
+  },
+  {
+    "chunk_id": "hsca_1d-0011",
+    "text": "Oswald",
+    "label": "person",
+    "score": 0.958
+  },
+  {
+    "chunk_id": "hsca_1d-0011",
+    "text": "Mexico City",
+    "label": "location",
+    "score": 0.803
+  },
+  {
+    "chunk_id": "hsca_intro-0003",
+    "text": "Congress",
+    "label": "organization",
+    "score": 0.927
+  },
+  {
+    "chunk_id": "hsca_intro-0003",
+    "text": "administrative agents",
+    "label": "organization",
+    "score": 0.646
+  },
+  {
+    "chunk_id": "hsca_intro-0003",
+    "text": "Government",
+    "label": "organization",
+    "score": 0.666
+  },
+  {
+    "chunk_id": "hsca_intro-0003",
+    "text": "country",
+    "label": "location",
+    "score": 0.95
+  },
+  {
+    "chunk_id": "hsca_intro-0003",
+    "text": "Congress",
+    "label": "organization",
+    "score": 0.941
+  },
+  {
+    "chunk_id": "hsca_intro-0003",
+    "text": "country",
+    "label": "location",
+    "score": 0.952
+  },
+  {
+    "chunk_id": "hsca_intro-0003",
+    "text": "Congress",
+    "label": "organization",
+    "score": 0.944
+  },
+  {
+    "chunk_id": "hsca_rec-0020",
+    "text": "committee",
+    "label": "organization",
+    "score": 0.574
+  },
+  {
+    "chunk_id": "hsca_rec-0020",
+    "text": "Warren Commission",
+    "label": "organization",
+    "score": 0.761
+  },
+  {
+    "chunk_id": "hsca_rec-0020",
+    "text": "Kennedy",
+    "label": "person",
+    "score": 0.811
+  },
+  {
+    "chunk_id": "hsca_rec-0020",
+    "text": "committee",
+    "label": "organization",
+    "score": 0.53
+  },
+  {
+    "chunk_id": "hsca_rec-0020",
+    "text": "committee",
+    "label": "organization",
+    "score": 0.567
+  },
+  {
+    "chunk_id": "hsca_rec-0020",
+    "text": "law enforcement agencies",
+    "label": "organization",
+    "score": 0.634
+  },
+  {
+    "chunk_id": "hsca_summary-0014",
+    "text": "The committee",
+    "label": "organization",
+    "score": 0.641
+  },
+  {
+    "chunk_id": "hsca_summary-0014",
+    "text": "James Earl Ray",
+    "label": "person",
+    "score": 0.932
+  },
+  {
+    "chunk_id": "hsca_summary-0014",
+    "text": "Dr. Martin Luther King",
+    "label": "person",
+    "score": 0.944
+  },
+  {
+    "chunk_id": "hsca_summary-0014",
+    "text": "The committee",
+    "label": "organization",
+    "score": 0.605
+  },
+  {
+    "chunk_id": "hsca_summary-0015",
+    "text": "Department of Justice",
+    "label": "organization",
+    "score": 0.715
+  },
+  {
+    "chunk_id": "hsca_summary-0015",
+    "text": "Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.935
+  },
+  {
+    "chunk_id": "hsca_summary-0015",
+    "text": "Department of Justice",
+    "label": "organization",
+    "score": 0.815
+  },
+  {
+    "chunk_id": "hsca_summary-0015",
+    "text": "Domestic Intelligence Division",
+    "label": "organization",
+    "score": 0.654
+  },
+  {
+    "chunk_id": "hsca_summary-0015",
+    "text": "Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.95
+  },
+  {
+    "chunk_id": "hsca_summary-0015",
+    "text": "Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.954
+  },
+  {
+    "chunk_id": "hsca_summary-0015",
+    "text": "Domestic Intelligence Division",
+    "label": "organization",
+    "score": 0.592
+  },
+  {
+    "chunk_id": "hsca_summary-0015",
+    "text": "Dr. King",
+    "label": "person",
+    "score": 0.948
+  },
+  {
+    "chunk_id": "hsca_summary-0015",
+    "text": "Dr. King",
+    "label": "person",
+    "score": 0.961
+  },
+  {
+    "chunk_id": "hsca_summary-0015",
+    "text": "Department of Justice",
+    "label": "organization",
+    "score": 0.831
+  },
+  {
+    "chunk_id": "hsca_summary-0015",
+    "text": "Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.954
+  },
+  {
+    "chunk_id": "hsca_summary-0015",
+    "text": "James Earl Ray",
+    "label": "person",
+    "score": 0.962
+  },
+  {
+    "chunk_id": "hsca_summary-0015",
+    "text": "Dr. King",
+    "label": "person",
+    "score": 0.973
+  },
+  {
+    "chunk_id": "hsca_summary-0015",
+    "text": "Federal Bureau of Investigation",
+    "label": "organization",
+    "score": 0.934
+  },
+  {
+    "chunk_id": "hsca_1d-0007",
+    "text": "CIA representative",
+    "label": "person",
+    "score": 0.828
+  },
+  {
+    "chunk_id": "hsca_1d-0007",
+    "text": "Oswald",
+    "label": "person",
+    "score": 0.849
+  },
+  {
+    "chunk_id": "hsca_1d-0007",
+    "text": "Soviet and Cuban Embassies",
+    "label": "organization",
+    "score": 0.519
+  },
+  {
+    "chunk_id": "hsca_1d-0007",
+    "text": "Mexico City",
+    "label": "location",
+    "score": 0.925
+  },
+  {
+    "chunk_id": "hsca_1d-0007",
+    "text": "Washington",
+    "label": "location",
+    "score": 0.856
+  },
+  {
+    "chunk_id": "hsca_1d-0007",
+    "text": "CIA",
+    "label": "organization",
+    "score": 0.727
+  },
+  {
+    "chunk_id": "hsca_1d-0007",
+    "text": "CIA representative",
+    "label": "person",
+    "score": 0.765
+  },
+  {
+    "chunk_id": "hsca_1d-0007",
+    "text": "CIA representative",
+    "label": "person",
+    "score": 0.684
+  },
+  {
+    "chunk_id": "hsca_1d-0007",
+    "text": "Oswald",
+    "label": "person",
+    "score": 0.878
+  },
+  {
+    "chunk_id": "hsca_rec-0018",
+    "text": "The committee",
+    "label": "organization",
+    "score": 0.605
+  },
+  {
+    "chunk_id": "hsca_rec-0018",
+    "text": "the committee",
+    "label": "organization",
+    "score": 0.582
+  },
+  {
+    "chunk_id": "hsca_rec-0018",
+    "text": "FBI",
+    "label": "organization",
+    "score": 0.855
+  },
+  {
+    "chunk_id": "hsca_rec-0018",
+    "text": "Armed Forces Institute of Pathology",
+    "label": "organization",
+    "score": 0.842
+  },
+  {
+    "chunk_id": "hsca_rec-0018",
+    "text": "committee",
+    "label": "organization",
+    "score": 0.575
+  },
+  {
+    "chunk_id": "hsca_rec-0018",
+    "text": "committee",
+    "label": "organization",
+    "score": 0.526
+  },
+  {
+    "chunk_id": "hsca_1d-0002",
+    "text": "Kennedy",
+    "label": "person",
+    "score": 0.962
+  },
+  {
+    "chunk_id": "hsca_1d-0002",
+    "text": "MILTEER",
+    "label": "person",
+    "score": 0.894
+  },
+  {
+    "chunk_id": "hsca_1d-0002",
+    "text": "MILTEER",
+    "label": "person",
+    "score": 0.919
+  },
+  {
+    "chunk_id": "hsca_1d-0002",
+    "text": "MILTEER",
+    "label": "person",
+    "score": 0.9
+  },
+  {
+    "chunk_id": "hsca_1d-0002",
+    "text": "MILTEER",
+    "label": "person",
+    "score": 0.895
+  },
+  {
+    "chunk_id": "hsca_1d-0002",
+    "text": "office building",
+    "label": "location",
+    "score": 0.754
+  },
+  {
+    "chunk_id": "hsca_1d-0002",
+    "text": "MILTEER",
+    "label": "person",
+    "score": 0.897
+  },
+  {
+    "chunk_id": "hsca_1d-0002",
+    "text": "Kennedy",
+    "label": "person",
+    "score": 0.968
+  },
+  {
+    "chunk_id": "hsca_1d-0002",
+    "text": "office building",
+    "label": "location",
+    "score": 0.702
+  },
+  {
+    "chunk_id": "hsca_1d-0002",
+    "text": "office buildings",
+    "label": "location",
+    "score": 0.521
+  },
+  {
+    "chunk_id": "hsca_1d-0002",
+    "text": "MILTEER",
+    "label": "person",
+    "score": 0.91
+  },
+  {
+    "chunk_id": "hsca_rec-0021",
+    "text": "witness",
+    "label": "person",
+    "score": 0.516
+  },
+  {
+    "chunk_id": "hsca_rec-0021",
+    "text": "Department of Justice",
+    "label": "organization",
+    "score": 0.945
+  },
+  {
+    "chunk_id": "hsca_rec-0021",
+    "text": "John Stuart Mill",
+    "label": "person",
+    "score": 0.966
+  },
+  {
+    "chunk_id": "hsca_intro-0001",
+    "text": "Martin Luther King, Jr.",
+    "label": "person",
+    "score": 0.972
+  },
+  {
+    "chunk_id": "hsca_intro-0001",
+    "text": "select committee",
+    "label": "organization",
+    "score": 0.717
+  },
+  {
+    "chunk_id": "hsca_intro-0001",
+    "text": "United States",
+    "label": "location",
+    "score": 0.688
+  },
+  {
+    "chunk_id": "hsca_intro-0001",
+    "text": "agencies and departments of the U.S. Government",
+    "label": "organization",
+    "score": 0.6
+  },
+  {
+    "chunk_id": "hsca_intro-0001",
+    "text": "agencies and departments of the U.S. Government",
+    "label": "organization",
+    "score": 0.582
+  },
+  {
+    "chunk_id": "hsca_intro-0001",
+    "text": "House",
+    "label": "organization",
+    "score": 0.55
+  },
+  {
+    "chunk_id": "hsca_intro-0001",
+    "text": "select committee",
+    "label": "organization",
+    "score": 0.684
+  },
+  {
+    "chunk_id": "hsca_rec-0008",
+    "text": "CIA",
+    "label": "organization",
+    "score": 0.902
+  },
+  {
+    "chunk_id": "hsca_rec-0008",
+    "text": "criminal elements",
+    "label": "organization",
+    "score": 0.56
+  },
+  {
+    "chunk_id": "hsca_rec-0008",
+    "text": "United States",
+    "label": "location",
+    "score": 0.946
+  },
+  {
+    "chunk_id": "hsca_rec-0008",
+    "text": "President Kennedy",
+    "label": "person",
+    "score": 0.954
+  },
+  {
+    "chunk_id": "hsca_rec-0013",
+    "text": "investigative agency",
+    "label": "organization",
+    "score": 0.709
+  },
+  {
+    "chunk_id": "hsca_1d-0005",
+    "text": "The Directorate of Operations",
+    "label": "organization",
+    "score": 0.518
+  },
+  {
+    "chunk_id": "hsca_1d-0005",
+    "text": "CIA",
+    "label": "organization",
+    "score": 0.633
+  },
+  {
+    "chunk_id": "hsca_1d-0005",
+    "text": "Central Intelligence Agency",
+    "label": "organization",
+    "score": 0.881
+  },
+  {
+    "chunk_id": "hsca_1d-0005",
+    "text": "extremely sensitive source",
+    "label": "person",
+    "score": 0.563
+  },
+  {
+    "chunk_id": "hsca_1d-0005",
+    "text": "Lee Oswald",
+    "label": "person",
+    "score": 0.974
+  },
+  {
+    "chunk_id": "hsca_rec-0014",
+    "text": "President",
+    "label": "person",
+    "score": 0.86
+  },
+  {
+    "chunk_id": "hsca_summary-0032",
+    "text": "National Institute of Law Enforcement and Criminal Justice",
+    "label": "organization",
+    "score": 0.547
+  },
+  {
+    "chunk_id": "hsca_summary-0032",
+    "text": "Department of Justice",
+    "label": "organization",
+    "score": 0.861
+  },
+  {
+    "chunk_id": "hsca_summary-0032",
+    "text": "National Science Foundation",
+    "label": "organization",
+    "score": 0.684
+  },
+  {
+    "chunk_id": "hsca_summary-0032",
+    "text": "President John F. Kennedy",
+    "label": "person",
+    "score": 0.967
+  },
+  {
+    "chunk_id": "hsca_summary-0032",
+    "text": "Department of Justice",
+    "label": "organization",
+    "score": 0.89
+  },
+  {
+    "chunk_id": "hsca_summary-0032",
+    "text": "President John F. Kennedy",
+    "label": "person",
+    "score": 0.944
+  },
+  {
+    "chunk_id": "hsca_summary-0032",
+    "text": "Dr. Martin Luther King, Jr.",
+    "label": "person",
+    "score": 0.899
+  },
+  {
+    "chunk_id": "hsca_summary-0032",
+    "text": "Department of Justice",
+    "label": "organization",
+    "score": 0.905
+  },
+  {
+    "chunk_id": "hsca_summary-0032",
+    "text": "Judiciary Committee",
+    "label": "organization",
+    "score": 0.551
+  },
+  {
+    "chunk_id": "hsca_summary-0032",
+    "text": "Washington, DC",
+    "label": "location",
+    "score": 0.812
   }
 ]

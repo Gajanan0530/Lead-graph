@@ -37,6 +37,7 @@ def main():
     parser.add_argument("--source", default="all")
     parser.add_argument("--n", type=int, default=40)
     parser.add_argument("--seed", type=int, default=5)
+    parser.add_argument("--prefix", default=None, help="only sample claims whose chunk_id starts with this")
     args = parser.parse_args()
 
     claims = json.loads((OUT_DIR / f"e3_{args.source}_claims.json").read_text(encoding="utf-8"))
@@ -49,7 +50,8 @@ def main():
         state = json.loads(state_path.read_text(encoding="utf-8"))
         print(f"Resuming your sample of {len(state['indices'])} claims.")
     else:
-        pool = [i for i, c in enumerate(claims) if c["checks"]["grounded"] and str(i) not in marks]
+        pool = [i for i, c in enumerate(claims) if c["checks"]["grounded"] and str(i) not in marks
+               and (args.prefix is None or c["chunk_id"].startswith(args.prefix))]
         picked = sorted(random.Random(args.seed).sample(pool, min(args.n, len(pool))))
         state = {"seed": args.seed, "pool_size": len(pool), "indices": picked, "done": {}}
         save(state_path, state)
