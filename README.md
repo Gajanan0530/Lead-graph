@@ -1,6 +1,6 @@
 ## Lead Graph
 
-A provenance-first investigative research graph. It maps how official reports describe people, places, and organizations connected to the JFK assassination investigation — and, just as importantly, where those reports agree, disagree, or leave gaps.
+A provenance-first investigative research graph. It maps how official reports describe people, places, and organizations connected to the JFK assassination investigation — and how the two reports refer to and build on each other.
 
 **This is a research tool, not a verdict.** Every connection you see traces back to an exact quoted passage from a named, public document. The graph never states or implies who was responsible for anything; it only shows what the source documents say, and lets you follow every claim back to its source.
 
@@ -13,7 +13,7 @@ A concrete example the graph surfaces automatically: the 1979 House Select Commi
 ## How it uses Relate
 
 - **Mode: single file.** The graph lives in `store/lead_graph.rl`, one portable file committed to this repo.
-- **Why this mode:** the dataset is modest (a few hundred documents' worth of passages) and the project needs to be inspectable and clonable by judges with zero setup — a single file is the simplest thing that satisfies that.
+- **Why this mode:** the dataset is modest (7 documents, 556 passages) and the project needs to be inspectable and clonable by judges with zero setup — a single file is the simplest thing that satisfies that.
 - **What the graph models:** `Document` → `Chunk` (a passage) → `Claim` (a subject/predicate/object extracted from that passage, carrying its exact quote, a stance label, and a status) → `Entity` (a person, place, or organization). Claims link to entities via `SUBJECT` and `MENTIONS`; entities link to the chunks they appear in via `MENTIONED_IN`.
 - **Relate features used:** persistent single-file storage, Cypher pattern matching, shortest-path queries (`ANY SHORTEST`, `SHORTEST k`) for multi-hop lead-finding, full-text indexes on claim and chunk text, and uniqueness constraints on every node type.
 
@@ -35,6 +35,8 @@ Both are U.S. government publications in the public domain. We use text only, ne
 7. `scripts/export_demo.py` — exports a static, self-contained `demo/index.html`: no server, no Relate install needed, just open it in a browser.
 
 ## Setup and run
+
+
 
 ```powershell
 python -m venv .venv
