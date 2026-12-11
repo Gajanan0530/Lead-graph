@@ -1,9 +1,9 @@
 """Export a static, self-contained HTML demo from the Relate graph. No server, no Relate
 install needed to view it: open the file in any browser.
 
-v2: color-codes entities by type, color-codes connections by their source document (so you can
-SEE which entities are discussed in more than one report), dims unrelated edges when you select
-a node, and adds a search box to jump straight to an entity by name.
+v3: dashboard-style layout (KPI cards, toolbar, carded panels), color-codes entities by type,
+color-codes connections by source document, dims unrelated edges on selection, search box,
+and outlined node labels that stay legible over any background.
 
 Run:  python scripts/export_demo.py
 Writes demo/index.html
@@ -77,51 +77,94 @@ TEMPLATE = """<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lead Graph - demo</title>
 <style>
-  :root { color-scheme: light dark; --bg:#fff; --fg:#111; --muted:#666; --line:#ccc; --card:#f4f4f4; --accent:#1a5fb4; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#15171a; --fg:#eee; --muted:#9aa0a6; --line:#3a3f44; --card:#1f2225; --accent:#6ea8fe; } }
+  :root {
+    color-scheme: light dark;
+    --bg:#f7f8fa; --surface:#ffffff; --fg:#14181f; --muted:#6b7280; --line:#e3e6ea;
+    --card-shadow: 0 1px 2px rgba(16,24,40,0.06), 0 1px 3px rgba(16,24,40,0.08);
+    --accent:#1a5fb4; --radius:12px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg:#0f1115; --surface:#171a21; --fg:#eef0f3; --muted:#9aa3af; --line:#2a2f3a;
+      --card-shadow: 0 1px 2px rgba(0,0,0,0.4), 0 2px 8px rgba(0,0,0,0.35);
+      --accent:#6ea8fe;
+    }
+  }
   * { box-sizing: border-box; }
-  body { margin:0; font-family: system-ui, sans-serif; background:var(--bg); color:var(--fg); }
-  header { padding:14px 20px; border-bottom:1px solid var(--line); }
-  header h1 { margin:0 0 4px; font-size:1.2rem; }
-  header p { margin:0; color:var(--muted); font-size:0.85rem; }
-  .row { display:flex; gap:16px; margin-top:8px; flex-wrap:wrap; align-items:center; }
-  .stats span { background:var(--card); padding:4px 10px; border-radius:999px; font-size:0.8rem; margin-right:8px; display:inline-block; }
-  .legend { display:flex; gap:14px; flex-wrap:wrap; font-size:0.78rem; color:var(--muted); }
-  .legend .swatch { display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:5px; vertical-align:middle; }
-  #search { padding:6px 10px; border-radius:6px; border:1px solid var(--line); background:var(--bg); color:var(--fg); font-size:0.85rem; min-width:220px; }
-  .layout { display:flex; height:calc(100vh - 128px); }
-  #graph { flex:2; min-width:0; }
-  #panel { flex:1; min-width:280px; max-width:420px; border-left:1px solid var(--line); overflow:auto; padding:14px; }
-  svg { width:100%; height:100%; }
-  .node circle { stroke:var(--bg); stroke-width:1.5px; cursor:pointer; transition:opacity 0.15s; }
-  .node text { font-size:10px; fill:var(--fg); pointer-events:none; transition:opacity 0.15s; }
-  .link { stroke-opacity:0.55; transition:opacity 0.15s, stroke-width 0.15s; }
-  .dim { opacity:0.12; }
-  .claim { border:1px solid var(--line); border-radius:8px; padding:10px; margin-bottom:10px; background:var(--card); }
-  .claim .tags span { display:inline-block; font-size:0.72rem; padding:1px 6px; border-radius:999px; margin-right:4px; border:1px solid var(--line); }
+  body { margin:0; font-family: -apple-system, "Segoe UI", system-ui, sans-serif; background:var(--bg); color:var(--fg); }
+
+  .topbar { background:var(--surface); border-bottom:1px solid var(--line); padding:18px 24px 16px; position:relative; }
+  .topbar::after { content:""; position:absolute; left:0; bottom:-1px; width:100%; height:3px;
+    background:linear-gradient(90deg, var(--accent), #8f5bdc); }
+  .topbar h1 { margin:0 0 4px; font-size:1.3rem; font-weight:700; letter-spacing:-0.01em; }
+  .topbar p { margin:0; color:var(--muted); font-size:0.86rem; max-width:860px; line-height:1.45; }
+
+  .kpis { display:flex; gap:12px; padding:14px 24px; flex-wrap:wrap; }
+  .kpi { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+    box-shadow:var(--card-shadow); padding:10px 18px; min-width:110px; }
+  .kpi .n { font-size:1.4rem; font-weight:700; line-height:1.1; }
+  .kpi .label { font-size:0.74rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.04em; margin-top:2px; }
+
+  .toolbar { display:flex; gap:22px; align-items:center; flex-wrap:wrap; padding:0 24px 14px; }
+  .toolbar .group { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+  .toolbar .group-label { font-size:0.72rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em; margin-right:2px; }
+  #search { padding:8px 12px; border-radius:8px; border:1px solid var(--line); background:var(--bg);
+    color:var(--fg); font-size:0.86rem; min-width:230px; }
+  #search:focus { outline:2px solid var(--accent); outline-offset:1px; }
+  .chip { display:inline-flex; align-items:center; gap:6px; font-size:0.78rem; color:var(--muted);
+    background:var(--surface); border:1px solid var(--line); border-radius:999px; padding:3px 10px 3px 6px; }
+  .chip .swatch { width:9px; height:9px; border-radius:50%; display:inline-block; }
+
+  .layout { display:grid; grid-template-columns: 1fr 380px; gap:16px; padding:0 24px 24px; height:calc(100vh - 190px); }
+  .card { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+    box-shadow:var(--card-shadow); overflow:hidden; display:flex; flex-direction:column; }
+  #graph { flex:1; min-height:0; }
+  svg { width:100%; height:100%; display:block; }
+  #panel { padding:16px; overflow:auto; }
+  #panel h2 { margin:0 0 12px; font-size:1.05rem; }
+
+  .node circle { stroke:var(--surface); stroke-width:2px; cursor:pointer; transition:opacity 0.15s; }
+  .node text { font-size:10.5px; fill:var(--fg); pointer-events:none; transition:opacity 0.15s;
+    paint-order:stroke; stroke:var(--surface); stroke-width:3px; stroke-linejoin:round; }
+  .link { stroke-opacity:0.6; transition:opacity 0.15s; }
+  .dim { opacity:0.1; }
+
+  .claim { border:1px solid var(--line); border-radius:10px; padding:12px; margin-bottom:12px;
+    background:var(--bg); animation:fadein 0.18s ease-out; }
+  @keyframes fadein { from{opacity:0; transform:translateY(2px);} to{opacity:1; transform:translateY(0);} }
+  .claim strong { font-size:0.95rem; }
+  .claim .tags { margin:6px 0; display:flex; flex-wrap:wrap; gap:5px; }
+  .claim .tags span { font-size:0.68rem; padding:2px 8px; border-radius:999px; border:1px solid var(--line);
+    color:var(--muted); text-transform:uppercase; letter-spacing:0.03em; }
   .claim .doctag { color:#fff; border:none; }
-  .claim blockquote { margin:6px 0; font-style:italic; }
-  .claim a { color:var(--accent); font-size:0.8rem; }
-  .hint { color:var(--muted); font-size:0.85rem; }
+  .claim .line { font-size:0.88rem; margin:4px 0; color:var(--fg); }
+  .claim blockquote { margin:8px 0; font-style:italic; font-size:0.88rem; color:var(--fg);
+    padding-left:10px; border-left:3px solid var(--line); }
+  .claim .src { font-size:0.78rem; color:var(--muted); }
+  .claim a { color:var(--accent); text-decoration:none; font-weight:600; }
+  .claim a:hover { text-decoration:underline; }
+  .hint { color:var(--muted); font-size:0.88rem; text-align:center; margin-top:40px; line-height:1.5; }
 </style>
 </head>
 <body>
-<header>
-  <h1>Lead Graph: a demo view</h1>
-  <p>Click or search for any entity to see its evidence-backed connections. Every claim links back to its exact source
-     quote. Edge color shows which report it comes from; node color shows entity type.
-     Top __TOP_N__ most-mentioned entities shown; the full graph has many more.</p>
-  <div class="row">
+<div class="topbar">
+  <h1>Lead Graph &mdash; evidence-backed investigative research</h1>
+  <p>Click or search for any entity to see its connections. Every link traces back to one exact
+     quoted passage from a named public document &mdash; this is a research lead finder, not a
+     conclusion generator.</p>
+</div>
+<div class="kpis" id="stats"></div>
+<div class="toolbar">
+  <div class="group">
+    <span class="group-label">Find</span>
     <input id="search" type="text" placeholder="Search an entity, e.g. Oswald&hellip;" autocomplete="off">
   </div>
-  <div class="row">
-    <div class="stats" id="stats"></div>
-    <div class="legend" id="legend"></div>
-  </div>
-</header>
+  <div class="group" id="legend-types"><span class="group-label">Entity type</span></div>
+  <div class="group" id="legend-docs"><span class="group-label">Source document</span></div>
+</div>
 <div class="layout">
-  <div id="graph"></div>
-  <div id="panel"><p class="hint">Click a node, or search above, to see its connections and evidence here.</p></div>
+  <div class="card"><div id="graph"></div></div>
+  <div class="card"><div id="panel"><p class="hint">Click a node, or search above,<br>to see its connections and evidence here.</p></div></div>
 </div>
 <script>
 const DATA = __DATA_JSON__;
@@ -129,17 +172,17 @@ const TYPE_COLOR = __TYPE_COLOR_JSON__;
 </script>
 <script>
 (function () {
-  const statsEl = document.getElementById("stats");
   const s = DATA.stats;
-  statsEl.innerHTML = `<span>${s.documents} document(s)</span><span>${s.chunks} passages</span>` +
-    `<span>${s.entities} entities (showing top ${DATA.nodes.length})</span><span>${s.claims} claims</span>`;
+  document.getElementById("stats").innerHTML = [
+    ["Documents", s.documents], ["Passages", s.chunks],
+    ["Entities", `${s.entities} <span style="font-size:0.7rem;color:var(--muted);font-weight:400">(top ${DATA.nodes.length} shown)</span>`],
+    ["Claims", s.claims],
+  ].map(([label, n]) => `<div class="kpi"><div class="n">${n}</div><div class="label">${label}</div></div>`).join("");
 
-  const legendEl = document.getElementById("legend");
-  const typeLegend = Object.entries(TYPE_COLOR).map(([t, c]) =>
-    `<span><span class="swatch" style="background:${c}"></span>${t}</span>`).join("");
-  const docLegend = DATA.docs.map(d =>
-    `<span><span class="swatch" style="background:${d.color}"></span>${d.title}</span>`).join("");
-  legendEl.innerHTML = typeLegend + docLegend;
+  document.getElementById("legend-types").innerHTML += Object.entries(TYPE_COLOR).map(([t, c]) =>
+    `<span class="chip"><span class="swatch" style="background:${c}"></span>${t}</span>`).join("");
+  document.getElementById("legend-docs").innerHTML += DATA.docs.map(d =>
+    `<span class="chip"><span class="swatch" style="background:${d.color}"></span>${d.title}</span>`).join("");
 
   const svgNS = "http://www.w3.org/2000/svg";
   const container = document.getElementById("graph");
@@ -149,10 +192,11 @@ const TYPE_COLOR = __TYPE_COLOR_JSON__;
   const nodes = DATA.nodes.map(n => Object.assign({}, n));
   const idToNode = Object.fromEntries(nodes.map(n => [n.id, n]));
   const links = DATA.links.filter(l => idToNode[l.a] && idToNode[l.b]);
+  links.forEach(l => { l.docColor = (DATA.docs.find(d => d.id === l.docid) || {}).color || "#999"; });
 
   function layout() {
     const w = container.clientWidth || 600, h = container.clientHeight || 600;
-    const cx = w / 2, cy = h / 2, r = Math.min(w, h) / 2 - 60;
+    const cx = w / 2, cy = h / 2, r = Math.min(w, h) / 2 - 64;
     nodes.forEach((n, i) => {
       const angle = (2 * Math.PI * i) / nodes.length;
       n.x = cx + r * Math.cos(angle);
@@ -162,7 +206,6 @@ const TYPE_COLOR = __TYPE_COLOR_JSON__;
   layout();
   window.addEventListener("resize", () => { layout(); draw(); });
 
-  let selectedId = null;
   let nodeEls = {}, linkEls = [];
 
   function draw() {
@@ -174,8 +217,8 @@ const TYPE_COLOR = __TYPE_COLOR_JSON__;
       const a = idToNode[l.a], b = idToNode[l.b];
       const line = document.createElementNS(svgNS, "line");
       line.setAttribute("class", "link");
-      line.setAttribute("stroke", l.docColor || "#999");
-      line.setAttribute("stroke-width", "1.4");
+      line.setAttribute("stroke", l.docColor);
+      line.setAttribute("stroke-width", "1.6");
       line.setAttribute("x1", a.x); line.setAttribute("y1", a.y);
       line.setAttribute("x2", b.x); line.setAttribute("y2", b.y);
       g.appendChild(line);
@@ -187,11 +230,11 @@ const TYPE_COLOR = __TYPE_COLOR_JSON__;
       grp.setAttribute("class", "node");
       grp.setAttribute("transform", `translate(${n.x},${n.y})`);
       const circle = document.createElementNS(svgNS, "circle");
-      circle.setAttribute("r", Math.min(16, 5 + Math.sqrt(n.count)));
+      circle.setAttribute("r", Math.min(17, 6 + Math.sqrt(n.count)));
       circle.setAttribute("fill", TYPE_COLOR[n.type] || "#888");
       grp.appendChild(circle);
       const text = document.createElementNS(svgNS, "text");
-      text.setAttribute("x", 10); text.setAttribute("y", 4);
+      text.setAttribute("x", 11); text.setAttribute("y", 4);
       text.textContent = n.name;
       grp.appendChild(text);
       grp.addEventListener("click", () => selectEntity(n.id));
@@ -199,9 +242,6 @@ const TYPE_COLOR = __TYPE_COLOR_JSON__;
       nodeEls[n.id] = grp;
     });
   }
-
-  // attach each link's document color up front
-  links.forEach(l => { l.docColor = (DATA.docs.find(d => d.id === l.docid) || {}).color || "#999"; });
   draw();
 
   function escapeHtml(s) {
@@ -221,7 +261,6 @@ const TYPE_COLOR = __TYPE_COLOR_JSON__;
   }
 
   function selectEntity(id) {
-    selectedId = id;
     highlight(id);
     const node = idToNode[id];
     const related = links.filter(l => l.a === id || l.b === id);
@@ -239,9 +278,9 @@ const TYPE_COLOR = __TYPE_COLOR_JSON__;
       html += `<div class="claim">
         <strong>${escapeHtml(other ? other.name : "?")}</strong>
         <div class="tags">${tags.join("")}</div>
-        <div>${escapeHtml(l.claim)}</div>
+        <div class="line">${escapeHtml(l.claim)}</div>
         <blockquote>&ldquo;${escapeHtml(l.quote)}&rdquo;</blockquote>
-        <div>${escapeHtml(l.doc)} &middot; <a href="${escapeHtml(l.url)}" target="_blank" rel="noopener">source</a></div>
+        <div class="src">${escapeHtml(l.doc)} &middot; <a href="${escapeHtml(l.url)}" target="_blank" rel="noopener">view source</a></div>
       </div>`;
     });
     panel.innerHTML = html;
@@ -272,8 +311,7 @@ def main():
         data = export_data(conn, args.top)
     html = (TEMPLATE
             .replace("__DATA_JSON__", json.dumps(data))
-            .replace("__TYPE_COLOR_JSON__", json.dumps(TYPE_COLOR))
-            .replace("__TOP_N__", str(args.top)))
+            .replace("__TYPE_COLOR_JSON__", json.dumps(TYPE_COLOR)))
     OUT.write_text(html, encoding="utf-8")
     print(f"Wrote {OUT} ({len(html) / 1024:.0f} KB)")
     print(f"Featured {len(data['nodes'])} entities, {len(data['links'])} connections, "
