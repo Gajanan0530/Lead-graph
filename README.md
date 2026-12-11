@@ -10,7 +10,7 @@ importantly, where those reports agree, disagree, or leave gaps.
 
 
 
-*\*This is a research tool, not a verdict.*\* Every connection you see traces back to an exact
+*\This is a research tool, not a verdict.\* Every connection you see traces back to an exact
 
 quoted passage from a named, public document. The graph never states or implies who was
 
